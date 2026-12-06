@@ -51,7 +51,7 @@ export const GUIDE_SLUGS = [
   'cast-local-videos-photos-iphone-tv',
   'cast-pdf-files-presentations-to-browser',
   'multi-browser-casting-up-to-3-screens',
-  'remote-quality-control-1080p-720p',
+  '30-languages-auto-system-localization',
   'fix-iphone-screen-mirroring-lag',
   'same-wifi-bonjour-airplayx-local',
   'private-local-wifi-screen-mirroring',
@@ -74,7 +74,7 @@ const EN_GUIDES: GuideItem[] = [
       { label: 'Receiver App', value: 'None (Chrome / Edge)' },
       { label: 'Frame Rate', value: 'Up to 60 FPS' },
       { label: 'Connection', value: 'Local Wi-Fi (IP / QR)' },
-      { label: 'Quality Modes', value: '1080p / 720p / 540p' },
+      { label: 'Streaming', value: 'Local WebRTC' },
     ],
     steps: [
       {
@@ -140,8 +140,8 @@ const EN_GUIDES: GuideItem[] = [
         body: 'Select the mode you want in the iOS app and start broadcasting to your Mac browser.',
       },
       {
-        title: 'Switch quality or go full screen',
-        body: 'Use the browser overlay controls to switch 1080p/720p/540p or enter full-screen mode.',
+        title: 'View full screen in your Mac browser',
+        body: 'Enter full-screen mode in Safari or Chrome for clean presentations and app demos.',
       },
     ],
     checklist: [
@@ -168,7 +168,7 @@ const EN_GUIDES: GuideItem[] = [
     specs: [
       { label: 'TV Address', value: 'http://airplayx.local' },
       { label: 'Receiver App', value: 'TV Built-in Browser' },
-      { label: 'Remote Control', value: '1080p / 720p / 540p' },
+      { label: 'Simultaneous', value: 'Up to 3 browsers' },
       { label: 'Port Fallback', value: 'Port 80 or 8080' },
     ],
     steps: [
@@ -404,7 +404,7 @@ const EN_GUIDES: GuideItem[] = [
     ],
     checklist: [
       'Use 5 GHz Wi-Fi when streaming to 2–3 browsers simultaneously.',
-      'Switch to 720p or 540p if multiple receivers experience buffering.',
+      'Limit simultaneous browsers to 3 or fewer for smooth playback.',
     ],
     faqs: [
       {
@@ -414,43 +414,43 @@ const EN_GUIDES: GuideItem[] = [
     ],
   },
   {
-    slug: 'remote-quality-control-1080p-720p',
-    category: 'mirroring',
-    badge: 'Quality • Adaptive Bitrate',
-    shortTitle: '1080p / 720p / 540p Control',
-    title: 'Switch 1080p, 720p & 540p Mirroring Quality From Your Browser',
+    slug: '30-languages-auto-system-localization',
+    category: 'setup',
+    badge: 'Localization • 30 Languages',
+    shortTitle: '30 Languages & Auto-Detect',
+    title: '30 Languages & Automatic System Language Detection',
     excerpt:
-      'Adjust resolution and bitrate directly from the receiving browser bar without restarting your iPhone screen broadcast.',
+      'Screen Mirroring: Browser Cast supports 30 languages out of the box and automatically follows your iOS system language.',
     readTime: '2 min read',
-    specPill: 'WebSocket Control • Live Switch',
+    specPill: '30 Languages • System Auto-Detect',
     specs: [
-      { label: 'Presets', value: 'HD 1080p / SD 720p / Smooth 540p' },
-      { label: 'Signaling', value: 'Local WebSocket' },
-      { label: 'Reconnection', value: 'Zero interruption' },
-      { label: 'HUD', value: 'Auto-hides after 3s' },
+      { label: 'Supported', value: '30 Languages' },
+      { label: 'Default', value: 'Follows iOS System Language' },
+      { label: 'Switchable', value: 'In-App Language Picker' },
+      { label: 'Onboarding', value: 'First-Launch Guides Included' },
     ],
     steps: [
       {
-        title: 'Move mouse or tap the browser screen',
-        body: 'The floating control bar at the top of the receiver web page appears when you move the cursor or tap.',
+        title: 'Automatic system language detection',
+        body: 'When you install the app, it automatically matches your iPhone or iPad system language across 30 supported locales.',
       },
       {
-        title: 'Click HD, SD, or Smooth',
-        body: 'The browser sends a WebSocket command to your iPhone, reconfiguring the hardware encoder on the fly.',
+        title: 'Switch languages anytime inside the app',
+        body: 'Open the in-app language settings if you prefer a different language from your device’s default.',
       },
       {
-        title: 'Enjoy clean full-screen viewing',
-        body: 'After 3 seconds of inactivity, the control bar fades out automatically for an unobstructed view.',
+        title: 'Use built-in feature guides',
+        body: 'First-launch onboarding and in-app feature guides walk you through Screen Mirroring, Live Camera, Photos, and Files in your language.',
       },
     ],
     checklist: [
-      'Use 1080p for presentations, text, and spreadsheets on 5 GHz Wi-Fi.',
-      'Use 540p Smooth mode on crowded 2.4 GHz Wi-Fi for the lowest latency.',
+      'Update to v1.5 or later for full 30-language support and follow-system detection.',
+      'Check the in-app feature guides if you are casting for the first time.',
     ],
     faqs: [
       {
-        q: 'Does changing quality disconnect the stream?',
-        a: 'No. The encoder updates bitrate and resolution dynamically without dropping the browser connection.',
+        q: 'Can I change the app language without changing my iPhone system language?',
+        a: 'Yes, you can choose any of the 30 supported languages directly in the app settings, or leave it set to follow your system language.',
       },
     ],
   },
@@ -466,7 +466,7 @@ const EN_GUIDES: GuideItem[] = [
     specPill: '5 GHz Wi-Fi • 60 FPS Tips',
     specs: [
       { label: 'Recommended Band', value: '5 GHz or Wi-Fi 6' },
-      { label: 'Fallback Quality', value: '720p / 540p Smooth' },
+      { label: 'Simultaneous', value: 'Max 3 Browsers' },
       { label: 'Power Mode', value: 'Disable Low Power Mode' },
       { label: 'Router Setting', value: 'Disable AP Isolation' },
     ],
@@ -480,8 +480,8 @@ const EN_GUIDES: GuideItem[] = [
         body: 'iOS Low Power Mode throttles hardware video encoding and background networking. Disable it during mirroring.',
       },
       {
-        title: 'Lower resolution to 720p or 540p in the browser',
-        body: 'If your router is far away or you have 2–3 browsers open, switching to 720p or 540p keeps frame rate smooth.',
+        title: 'Keep simultaneous browsers to 3 or fewer',
+        body: 'If your router is far away, closing extra browser tabs and keeping receivers to 3 or fewer keeps frame rate smooth.',
       },
     ],
     checklist: [
@@ -629,11 +629,11 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
       title: '複数のブラウザで同時に視聴する方法（最大3台まで推奨）',
       excerpt: '同じURLを開くだけで、テレビ・PC・iPadなど複数のブラウザで同時に画面を共有できます。',
     },
-    'remote-quality-control-1080p-720p': {
-      badge: '画質設定 • 遠隔操作',
-      shortTitle: '1080p / 720p / 540p切替',
-      title: 'ブラウザ側から1080p・720p・540pの画質をリアルタイム切り替え',
-      excerpt: '配信を止めずに、受信側ブラウザのコントロールバーから画質を変更できます。',
+    '30-languages-auto-system-localization': {
+      badge: '多言語 • 30言語対応',
+      shortTitle: '30言語＆システム言語連動',
+      title: '30言語対応とシステム言語の自動検出',
+      excerpt: 'システム言語への自動追従と30言語のアプリ内切り替えに対応し、初回ガイドも収録。',
     },
     'fix-iphone-screen-mirroring-lag': {
       badge: 'トラブル対処 • 低遅延',
@@ -703,11 +703,11 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
       title: '여러 브라우저에서 동시에 화면 시청하기 (최대 3개 권장)',
       excerpt: '같은 주소를 열면 TV, PC, iPad 등 최대 3개 브라우저에서 동시에 시청할 수 있습니다.',
     },
-    'remote-quality-control-1080p-720p': {
-      badge: '화질 제어 • 원격 전환',
-      shortTitle: '1080p / 720p / 540p 전환',
-      title: '브라우저에서 1080p·720p·540p 미러링 화질 실시간 변경하기',
-      excerpt: '연결을 끊지 않고 수신 브라우저 상단 바에서 해상도를 즉시 조절할 수 있습니다.',
+    '30-languages-auto-system-localization': {
+      badge: '현지화 • 30개 언어',
+      shortTitle: '30개 언어 & 시스템 자동 감지',
+      title: '30개 언어 지원 및 시스템 언어 자동 감지',
+      excerpt: 'iOS 시스템 언어를 자동으로 감지하며 앱 내에서 30개 언어를 자유롭게 전환할 수 있습니다.',
     },
     'fix-iphone-screen-mirroring-lag': {
       badge: '문제 해결 • 성능',
@@ -777,11 +777,11 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
       title: '支援多個瀏覽器同時接收同一畫面（建議不超過 3 個）',
       excerpt: '只要在同一個 Wi-Fi 下開啟相同網址，電視、電腦與平板瀏覽器就能同時觀看。',
     },
-    'remote-quality-control-1080p-720p': {
-      badge: '畫質切換 • 遠端控制',
-      shortTitle: '1080p / 720p / 540p 切換',
-      title: '直接從接收端瀏覽器即時切換 1080p、720p 與 540p 鏡像畫質',
-      excerpt: '無需中斷連線，在網頁控制列點選畫質即可即時調整輸出解析度。',
+    '30-languages-auto-system-localization': {
+      badge: '多語言 • 30 種語言',
+      shortTitle: '支援 30 種語言與跟隨系統',
+      title: '內建 30 種語言本地化與自動跟隨系統語言',
+      excerpt: '支援跟隨 iOS 系統語言並提供 30 種語言切換，搭配首次啟動引導快速上手。',
     },
     'fix-iphone-screen-mirroring-lag': {
       badge: '排錯指南 • 流暢度',
@@ -851,11 +851,11 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
       title: '支持多个浏览器同时接收同一画面（建议同时连接不超过 3 个）',
       excerpt: '在同一 Wi-Fi 下用电视、电脑、iPad 打开同一网址即可同时观看，接收端免装任何客户端。',
     },
-    'remote-quality-control-1080p-720p': {
-      badge: '画质控制 • 远程切换',
-      shortTitle: '1080p / 720p / 540p 切换',
-      title: '直接在浏览器端实时切换 1080p、720p 与 540p 镜像画质',
-      excerpt: '无需断开重连，在接收端网页顶部控制栏点击即可动态调整输出分辨率。',
+    '30-languages-auto-system-localization': {
+      badge: '多语言 • 30 种语言',
+      shortTitle: '支持 30 种语言与跟随系统',
+      title: '内置 30 种语言本地化与自动跟随系统语言',
+      excerpt: '支持跟随 iOS 系统语言并提供 30 种语言切换，搭配首次启动引导轻松上手。',
     },
     'fix-iphone-screen-mirroring-lag': {
       badge: '排查优化 • 流畅度',

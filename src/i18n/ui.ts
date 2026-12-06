@@ -105,8 +105,8 @@ const EN: UiCopy = {
     {
       badge: 'Step 3 • Mirror or Live Camera',
       title: 'Screen Mirroring & Remote Shutter',
-      desc: 'Mirror your screen at up to 60 FPS with 1080p/720p/540p switching, or preview your live camera in another browser and snap portraits or group photos remotely.',
-      checks: ['Up to 60 FPS', '1080p / 720p / 540p', 'Remote Camera Shutter'],
+      desc: 'Mirror your screen at up to 60 FPS over local Wi-Fi, or preview your live camera in another browser and snap portraits or group photos remotely.',
+      checks: ['Up to 60 FPS', 'Local WebRTC', 'Remote Camera Shutter'],
     },
     {
       badge: 'Step 4 • Cast Photos, Videos & Files',
@@ -133,8 +133,8 @@ const EN: UiCopy = {
       desc: 'Choose Screen Mirroring, Live Camera, Photos, or Files in the app and view immediately across up to 3 browsers at once.',
     },
     {
-      title: 'Remote shutter & quality control',
-      desc: 'Control the camera shutter remotely from the browser for group photos, or switch 1080p/720p/540p mirroring quality on the fly.',
+      title: 'Remote shutter & live preview',
+      desc: 'Control the camera shutter remotely from the browser for group photos, or view your screen full-screen on any compatible browser.',
     },
   ],
   mode1Tag: 'Mode 1 • Live Screen & Camera',
@@ -516,8 +516,8 @@ const ZH_TW: UiCopy = {
     {
       badge: '步驟 3 • 螢幕鏡像與即時相機',
       title: '最高 60 FPS 鏡像與遠端遙控拍照',
-      desc: '以最高 60 FPS 同步手機畫面並可遠端切換 1080p/720p/540p，或將手機架在遠處，從瀏覽器預覽鏡頭並遠端按下快門拍合照或人像。',
-      checks: ['最高 60 FPS', '1080p / 720p / 540p', '遠端遙控快門'],
+      desc: '以最高 60 FPS 同步手機畫面到瀏覽器，或將手機架在遠處，從瀏覽器預覽鏡頭並遠端按下快門拍合照或人像。',
+      checks: ['最高 60 FPS', '區域網路 WebRTC', '遠端遙控快門'],
     },
     {
       badge: '步驟 4 • 投射照片、影片與檔案',
@@ -533,7 +533,7 @@ const ZH_TW: UiCopy = {
     { title: '連上同一個 Wi-Fi', desc: '將投屏手機與接收端（電視、Windows/Mac 電腦、iPad 或手機）連到同一個區域網路。' },
     { title: '掃碼或輸入網址', desc: '在接收端的 Chrome、Safari、Edge 或電視瀏覽器掃描 App 內二維碼，或輸入頁面顯示的網址。' },
     { title: '選擇螢幕、相機、相簿或檔案', desc: '在 App 中選擇「螢幕鏡像」、「即時相機」、「相簿」或「檔案」，支援最多 3 個瀏覽器同時觀看。' },
-    { title: '遠端快門與即時畫質切換', desc: '在瀏覽器端遠端按下快門拍照，或即時切換 1080p / 720p / 540p 鏡像畫質。' },
+    { title: '遠端快門與大螢幕預覽', desc: '在瀏覽器端即時預覽鏡頭構圖並遠端按下快門拍照，或全螢幕觀看手機鏡像。' },
   ],
   mode1Tag: '模式 1 • 螢幕與即時相機',
   mode1Title: '瀏覽器螢幕鏡像與遠端遙控拍照',
@@ -640,8 +640,8 @@ const ZH_CN: UiCopy = {
     {
       badge: '步骤 3 • 屏幕镜像与实时相机',
       title: '最高 60 FPS 镜像与远程遥控拍照',
-      desc: '支持最高 60 FPS 屏幕镜像与网页端切换 1080p/720p/540p，还可把手机架在远处，在另一台设备的浏览器中实时预览镜头并远程按下快门。',
-      checks: ['最高 60 FPS', '1080p / 720p / 540p', '远程遥控快门'],
+      desc: '通过本地 Wi-Fi 将手机画面以高帧率同步到浏览器，还可把手机架在远处，在另一台设备的浏览器中实时预览镜头并远程按下快门。',
+      checks: ['高帧率同步', '局域网 WebRTC', '远程遥控快门'],
     },
     {
       badge: '步骤 4 • 相册影音与文件分享',
@@ -657,7 +657,7 @@ const ZH_CN: UiCopy = {
     { title: '连接同一 Wi-Fi', desc: '将投屏手机与接收设备（电视、Windows / Mac 电脑、iPad 或手机）连接到同一 Wi-Fi 或局域网。' },
     { title: '扫码或输入网址', desc: '在接收设备的 Chrome、Safari、Edge 或电视浏览器中扫描应用内二维码，或输入页面提供的网址。' },
     { title: '选择屏幕、相机、相册或文件', desc: '选择「屏幕镜像」、「实时相机」、「相册」或「文件」，支持最多 3 个浏览器同时观看。' },
-    { title: '远程快门与画质调节', desc: '可在浏览器中远程预览构图并按下快门拍照，或在镜像时随时切换 1080p / 720p / 540p 画质。' },
+    { title: '远程快门与大屏观看', desc: '可在浏览器中远程预览构图并按下快门拍照，或在接收端浏览器中全屏观看手机画面。' },
   ],
   mode1Tag: '模式 1 • 屏幕镜像与实时相机',
   mode1Title: '浏览器屏幕镜像与远程遥控拍照',
