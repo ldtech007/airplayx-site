@@ -42,8 +42,8 @@ The site is available in 9 languages: English (https://airplayx.ldtiger.com/), J
 - Mirror iPhone to Windows PC Browser Without Installing Software: https://airplayx.ldtiger.com/guides/mirror-iphone-to-pc-browser/
 - Mirror iPhone to Mac via Safari or Chrome Over Wi-Fi: https://airplayx.ldtiger.com/guides/mirror-iphone-to-mac-browser/
 - Cast iPhone to Any Smart TV Browser with airplayx.local: https://airplayx.ldtiger.com/guides/cast-iphone-to-smart-tv-browser/
-- Live Camera & Remote Shutter: Frame Portraits & Group Photos From Any Browser: https://airplayx.ldtiger.com/guides/live-camera-stream-iphone-to-screen/
-- Cast Photos, Live Photos & Local Videos to Any Browser: https://airplayx.ldtiger.com/guides/cast-local-videos-photos-iphone-tv/
+- Live Camera & Remote Shutter: Frame Portraits & Group Photos From a Compatible Browser: https://airplayx.ldtiger.com/guides/live-camera-stream-iphone-to-screen/
+- Cast Photos, Live Photos & Local Videos to a Compatible Browser: https://airplayx.ldtiger.com/guides/cast-local-videos-photos-iphone-tv/
 - Share PDFs, Documents & Presentations to a Browser for Meetings & Teaching: https://airplayx.ldtiger.com/guides/cast-pdf-files-presentations-to-browser/
 - Cast to Multiple Browsers at Once (Up to 3 Screens): https://airplayx.ldtiger.com/guides/multi-browser-casting-up-to-3-screens/
 - 30 Languages & Automatic System Language Detection: https://airplayx.ldtiger.com/guides/30-languages-auto-system-localization/
