@@ -65,7 +65,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'mirroring',
     badge: 'Mirroring • Windows PC',
     shortTitle: 'iPhone to PC Browser',
-    title: 'Mirror iPhone to Windows PC Browser Without Installing Software',
+    title: 'Mirror iPhone to PC Browser: No Software Needed',
     excerpt:
       'Use Screen Mirroring: Browser Cast to mirror your iPhone or iPad screen to Chrome or Edge on Windows over local Wi-Fi — zero desktop client needed.',
     readTime: '3 min read',
@@ -115,7 +115,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'mirroring',
     badge: 'Mirroring • macOS',
     shortTitle: 'iPhone to Mac Browser',
-    title: 'Mirror iPhone to Mac via Safari or Chrome Over Wi-Fi',
+    title: 'Mirror iPhone to Mac via Safari or Chrome',
     excerpt:
       'Mirror your iPhone screen, photos, or PDFs directly to Safari or Chrome on any Mac over local Wi-Fi — ideal for demos and app testing without cables.',
     readTime: '3 min read',
@@ -160,9 +160,9 @@ const EN_GUIDES: GuideItem[] = [
     category: 'mirroring',
     badge: 'Smart TV • Browser',
     shortTitle: 'Smart TV Browser Cast',
-    title: 'Cast iPhone to a Compatible Smart TV Browser with airplayx.local',
+    title: 'Cast iPhone to a Compatible Smart TV Browser',
     excerpt:
-      'Open http://airplayx.local or scan the QR code in your Smart TV’s built-in web browser to mirror your iPhone screen, photos, and videos wirelessly — no TV app needed.',
+      'Open http://airplayx.local or scan the QR code in your Smart TV’s web browser to mirror your iPhone screen, photos, and videos — no TV app needed.',
     readTime: '3 min read',
     specPill: 'TV Browser • airplayx.local',
     specs: [
@@ -205,7 +205,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'camera',
     badge: 'Live Camera • Teaching & Demos',
     shortTitle: 'Live Camera to Browser',
-    title: 'Stream iPhone Live Camera to a Compatible Browser for Teaching & Demos',
+    title: 'Stream iPhone Live Camera to a Compatible Browser',
     excerpt:
       'Turn your iPhone into a wireless document camera or demo cam. Stream live camera video to a compatible browser on a projector, laptop, or TV.',
     readTime: '3 min read',
@@ -250,7 +250,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'camera',
     badge: 'Live Camera • Remote Shutter',
     shortTitle: 'Remote Camera & Group Photos',
-    title: 'Live Camera & Remote Shutter: Frame Portraits & Group Photos From a Compatible Browser',
+    title: 'Live Camera & Remote Shutter: Group Photos',
     excerpt:
       'Mount your iPhone on a tripod, preview the live camera view in a browser on your iPad, laptop, or another phone, and tap the shutter remotely.',
     readTime: '3 min read',
@@ -295,7 +295,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'media',
     badge: 'Media • Photos & Videos',
     shortTitle: 'Photos, Live Photos & Videos',
-    title: 'Cast Photos, Live Photos & Local Videos to a Compatible Browser',
+    title: 'Cast Photos & Videos to a Compatible Browser',
     excerpt:
       'Share album photos, Live Photos, and local videos from your iPhone straight to a TV, Mac, or PC browser for family moments on a bigger screen.',
     readTime: '3 min read',
@@ -336,7 +336,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'media',
     badge: 'Files • Meetings & Teaching',
     shortTitle: 'PDFs & Files to Browser',
-    title: 'Share PDFs, Documents & Presentations to a Browser for Meetings & Teaching',
+    title: 'Share PDFs & Presentations to a Browser',
     excerpt:
       'Wirelessly share PDFs, documents, and slide decks from your iPhone or iPad to any meeting room or classroom browser without USB drives or cables.',
     readTime: '3 min read',
@@ -377,7 +377,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'mirroring',
     badge: 'Multi-Screen • Up to 3 Browsers',
     shortTitle: 'Multi-Browser Casting (≤3)',
-    title: 'Cast to Multiple Browsers at Once (Up to 3 Screens)',
+    title: 'Cast to Multiple Browsers (Up to 3 Screens)',
     excerpt:
       'Need to share your iPhone screen or camera to a TV, a laptop, and an iPad at the same time? Open the same local address on multiple browsers.',
     readTime: '2 min read',
@@ -418,7 +418,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'setup',
     badge: 'Localization • 30 Languages',
     shortTitle: '30 Languages & Auto-Detect',
-    title: '30 Languages & Automatic System Language Detection',
+    title: '30 Languages & Automatic System Detection',
     excerpt:
       'Screen Mirroring: Browser Cast supports 30 languages out of the box and automatically follows your iOS system language.',
     readTime: '2 min read',
@@ -459,7 +459,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'setup',
     badge: 'Troubleshooting • Performance',
     shortTitle: 'Fix Mirroring Lag',
-    title: 'How to Reduce Lag & Stutter in Wireless Browser Mirroring',
+    title: 'How to Reduce Lag & Stutter in Mirroring',
     excerpt:
       'Practical Wi-Fi and iOS settings to get smooth wireless browser mirroring with minimal latency.',
     readTime: '3 min read',
@@ -500,7 +500,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'setup',
     badge: 'Networking • Local Wi-Fi',
     shortTitle: 'How airplayx.local Works',
-    title: 'How airplayx.local & Local Wi-Fi Discovery Work (Zero Cloud)',
+    title: 'How airplayx.local & Local Discovery Work',
     excerpt:
       'Understand how Bonjour mDNS, local IP addresses, and Local Network permissions connect your browser without external servers.',
     readTime: '3 min read',
@@ -541,7 +541,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'compare',
     badge: 'Privacy • Browser Cast',
     shortTitle: 'Why Browser Cast & Local Privacy',
-    title: 'Browser Cast & 100% Local Wi-Fi: Why Zero Receiver Apps & Zero Cloud Matter',
+    title: 'Browser Cast & 100% Local Wi-Fi: Zero Cloud',
     excerpt:
       'Skip installing receiver apps on every computer or TV and keep every frame strictly inside your local Wi-Fi.',
     readTime: '3 min read',
