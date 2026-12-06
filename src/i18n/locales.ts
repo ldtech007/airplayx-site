@@ -25,14 +25,14 @@ export const LOCALES: LocaleMeta[] = [
   { code: 'es', hreflang: 'es', ogLocale: 'es_ES', label: 'Español', shortCode: 'ES', prefix: '/es' },
   { code: 'de', hreflang: 'de', ogLocale: 'de_DE', label: 'Deutsch', shortCode: 'DE', prefix: '/de' },
   { code: 'fr', hreflang: 'fr', ogLocale: 'fr_FR', label: 'Français', shortCode: 'FR', prefix: '/fr' },
-  { code: 'pt-br', hreflang: 'pt-BR', ogLocale: 'pt_BR', label: 'Português', shortCode: 'PT', prefix: '/pt-br' },
+  { code: 'pt-br', hreflang: 'pt-br', ogLocale: 'pt_BR', label: 'Português', shortCode: 'PT', prefix: '/pt-br' },
   { code: 'zh-tw', hreflang: 'zh-TW', ogLocale: 'zh_TW', label: '繁體中文', shortCode: '繁', prefix: '/zh-tw' },
   { code: 'zh-cn', hreflang: 'zh-CN', ogLocale: 'zh_CN', label: '简体中文', shortCode: '简', prefix: '/zh-cn' },
 ];
 
 export const SITE_URL = 'https://airplayx.ldtiger.com';
-export const APP_STORE_URL = 'https://apps.apple.com/us/app/id6761013060';
-export const APP_STORE_CN_URL = 'https://apps.apple.com/cn/app/id6761013060';
+export const APP_STORE_URL = 'https://apps.apple.com/us/app/screen-mirroring-browser-cast/id6761013060';
+export const APP_STORE_CN_URL = 'https://apps.apple.com/cn/app/%E6%8A%95%E5%B1%8F%E4%BA%86%E4%B9%88/id6761013060';
 export const PRIVACY_URL = 'https://www.ldtiger.com/screenmirroring_privacy-policy.html';
 export const TERMS_URL = 'https://www.ldtiger.com/screenmirroring_TermsOfService.html';
 

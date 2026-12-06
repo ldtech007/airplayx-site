@@ -22,8 +22,8 @@ const appStoreHref = getAppStoreUrl(locale);
 const categories: { id: 'all' | GuideCategory; label: string }[] = [
   { id: 'all', label: ui.catAll },
   { id: 'mirroring', label: ui.catMirroring },
-  { id: 'tv-cast', label: ui.catTvCast },
   { id: 'camera', label: ui.catCamera },
+  { id: 'media', label: ui.catMedia },
   { id: 'setup', label: ui.catSetup },
   { id: 'compare', label: ui.catCompare },
 ];
@@ -101,7 +101,7 @@ const faqSchema = {
         </div>
 
         <h1>{ui.heroTitle}</h1>
-        <p class="appstore-name">AirPlayX: Screen Mirroring &amp; TV Cast • iOS 16+</p>
+        <p class="appstore-name">Screen Mirroring: Browser Cast • iOS 16+</p>
         <p class="lead">{ui.heroLead}</p>
 
         <div class="hero-ctas">
@@ -353,10 +353,10 @@ const faqSchema = {
     (function () {
       var bgColors = ['#0f172a', '#0c2d48', '#172554', '#0f2922'];
       var specs = [
-        'WebRTC • Local Wi-Fi • Port 80/8080',
-        'QR Code • http://airplayx.local • Zero App',
-        'Up to 60 FPS • 1080p / 720p / 540p',
-        'DLNA TV • Apple AirPlay 2 • 4K Media',
+        'Local Wi-Fi • No Receiver App • Zero Cloud',
+        'QR Code • http://airplayx.local • Up to 3 Browsers',
+        'Up to 60 FPS • 1080p/720p/540p • Remote Shutter',
+        'Photos • Live Photos • Videos • PDFs & Files',
       ];
       var badgeEl = document.getElementById('stageBadge');
       var specEl = document.getElementById('stageSpec');
