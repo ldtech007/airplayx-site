@@ -1,0 +1,51 @@
+# AirPlayX
+
+> AirPlayX is an iPhone and iPad screen mirroring, live camera, and TV casting app. Mirror your screen at up to 60 FPS directly to any modern web browser on the same Wi-Fi without installing a receiver app, or cast local photos, videos, and files to compatible Smart TVs via DLNA and Apple AirPlay 2.
+
+- Website: https://airplayx.ldtiger.com/
+- App Store: https://apps.apple.com/us/app/id6761013060 (China: https://apps.apple.com/cn/app/id6761013060)
+- Developer: Liudahu Technology (Shenzhen) Co., Ltd.
+- Category: Utilities / Photo & Video. Current version: 1.5.
+
+## What it does
+
+- **Zero-Client WebRTC Browser Mirroring**: Mirror your iPhone or iPad screen at up to 60 FPS directly to Chrome, Safari, Edge, or Smart TV browsers on the same Wi-Fi. Connect via QR code, local IP, or `http://airplayx.local`.
+- **Remote Quality Control**: Switch between 1080p, 720p, and 540p directly from the receiving browser without interrupting the stream.
+- **Live Camera Cast**: Stream your iPhone camera live to a big screen or browser for demonstrations, classroom teaching, and product showcases, with remote shutter and recording.
+- **DLNA Smart TV Media Cast**: Auto-discover compatible DLNA Smart TVs (Samsung, LG, Xiaomi, Hisense, TCL, etc.) on the local network and push local photos, videos, and files directly from your phone.
+- **Native Apple AirPlay 2**: Built-in system AirPlay picker to cast to Apple TV and AirPlay 2-compatible TVs and Macs.
+
+## Pricing
+
+- Free to download with daily free usage (10-minute first-time mirroring/camera bonus, 5 minutes/day after, 3 camera shots/day, 3 media casts/day).
+- **AirPlayX Pro Monthly**: $1.99/month (with 3-day free trial).
+- **AirPlayX Pro Lifetime**: $9.99 one-time purchase (Family Shareable).
+- Prices may vary by region and are shown in the app before purchase.
+
+## Requirements
+
+- iPhone or iPad with iOS 16.0 or later.
+- Both sender and receiver devices must be on the same local Wi-Fi network.
+
+## Privacy
+
+- 100% local Wi-Fi: an embedded HTTP + WebSocket signaling server runs directly on your iPhone. No account required and no cloud video relay.
+
+## Languages
+
+The site is available in 9 languages: English (https://airplayx.ldtiger.com/), Japanese (/ja/), Korean (/ko/), Spanish (/es/), German (/de/), French (/fr/), Portuguese (/pt-br/), Traditional Chinese (/zh-tw/), Simplified Chinese (/zh-cn/).
+
+## Guides
+
+- Mirror iPhone to PC Browser Without Installing Software: https://airplayx.ldtiger.com/guides/mirror-iphone-to-pc-browser/
+- Mirror iPhone to Mac via Chrome or Safari Over Wi-Fi: https://airplayx.ldtiger.com/guides/mirror-iphone-to-mac-browser/
+- Cast iPhone to Any Smart TV Browser with airplayx.local: https://airplayx.ldtiger.com/guides/cast-iphone-to-smart-tv-browser/
+- Cast iPhone Videos & Photos to Samsung, LG & Xiaomi TVs (DLNA): https://airplayx.ldtiger.com/guides/dlna-cast-iphone-to-samsung-lg-tv/
+- Native AirPlay 2 Casting from iPhone to Apple TV & AirPlay TVs: https://airplayx.ldtiger.com/guides/airplay-2-iphone-to-apple-tv/
+- Stream iPhone Live Camera to a Big Screen for Teaching & Demos: https://airplayx.ldtiger.com/guides/live-camera-stream-iphone-to-screen/
+- Turn Your iPhone Into a Local Media Server for Photos & 4K Videos: https://airplayx.ldtiger.com/guides/cast-local-videos-photos-iphone-tv/
+- Switch 1080p, 720p & 540p Mirroring Quality From Your Browser: https://airplayx.ldtiger.com/guides/remote-quality-control-1080p-720p/
+- How to Reduce Lag & Stutter in Wireless Screen Mirroring: https://airplayx.ldtiger.com/guides/fix-iphone-screen-mirroring-lag/
+- How airplayx.local & Local Wi-Fi Discovery Work (Zero Cloud): https://airplayx.ldtiger.com/guides/same-wifi-bonjour-airplayx-local/
+- WebRTC Browser Mirroring vs Apple AirPlay vs DLNA: Which to Use?: https://airplayx.ldtiger.com/guides/airplayx-vs-airplay-vs-dlna/
+- 100% Local Wi-Fi Screen Mirroring: Why Zero Cloud Relay Matters: https://airplayx.ldtiger.com/guides/private-local-wifi-screen-mirroring/
