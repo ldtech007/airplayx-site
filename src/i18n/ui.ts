@@ -105,8 +105,8 @@ const EN: UiCopy = {
     {
       badge: 'Step 3 • Mirror or Live Camera',
       title: 'Screen Mirroring & Remote Shutter',
-      desc: 'Mirror your screen at up to 60 FPS over local Wi-Fi, or preview your live camera in another browser and snap portraits or group photos remotely.',
-      checks: ['Up to 60 FPS', 'Local WebRTC', 'Remote Camera Shutter'],
+      desc: 'Mirror your screen in real time over local Wi-Fi, or preview your live camera in another browser and snap portraits or group photos remotely.',
+      checks: ['Real-Time Mirroring', 'Local Wi-Fi', 'Remote Camera Shutter'],
     },
     {
       badge: 'Step 4 • Cast Photos, Videos & Files',
@@ -140,7 +140,7 @@ const EN: UiCopy = {
   mode1Tag: 'Mode 1 • Live Screen & Camera',
   mode1Title: 'Browser Screen Mirroring & Remote Camera',
   mode1Desc:
-    'Mirror your iPhone screen to Chrome, Safari, Edge, or a TV browser at up to 60 FPS, or mount your phone and use another browser to preview the live camera and trigger the shutter remotely.',
+    'Mirror your iPhone screen to Chrome, Safari, Edge, or a TV browser over local Wi-Fi, or mount your phone and use another browser to preview the live camera and trigger the shutter remotely.',
   mode2Tag: 'Mode 2 • Media & Documents',
   mode2Title: 'Photos, Live Photos, Videos & PDF Files',
   mode2Desc:
@@ -238,7 +238,7 @@ const JA: UiCopy = {
   howSub: 'ローカルWi-Fi上の互換ブラウザだけで完結。テレビやPCに受信ソフトを入れる必要はありません。',
   mode1Tag: 'モード1 • 画面＆ライブカメラ',
   mode1Title: 'ブラウザ画面ミラーリング＆遠隔カメラ',
-  mode1Desc: '最大60FPSで画面をブラウザに共有。さらに離れた場所のiPhoneカメラを別端末のブラウザでプレビューしながら遠隔シャッターが切れます。',
+  mode1Desc: 'iPhone画面をブラウザへリアルタイムに共有。さらに離れた場所のiPhoneカメラを別端末のブラウザでプレビューしながら遠隔シャッターが切れます。',
   mode2Tag: 'モード2 • 写真・動画・ファイル',
   mode2Title: '写真・Live Photo・動画・PDF資料の共有',
   mode2Desc: 'アルバムの写真やLive Photo、ローカル動画、PDFやプレゼン資料を大画面ブラウザへワイヤレス送信。家族の団らんや会議・授業に最適です。',
@@ -515,9 +515,9 @@ const ZH_TW: UiCopy = {
     },
     {
       badge: '步驟 3 • 螢幕鏡像與即時相機',
-      title: '最高 60 FPS 鏡像與遠端遙控拍照',
-      desc: '以最高 60 FPS 同步手機畫面到瀏覽器，或將手機架在遠處，從瀏覽器預覽鏡頭並遠端按下快門拍合照或人像。',
-      checks: ['最高 60 FPS', '區域網路 WebRTC', '遠端遙控快門'],
+      title: '即時螢幕鏡像與遠端遙控拍照',
+      desc: '透過區域網路將手機畫面即時同步到瀏覽器，或將手機架在遠處，從瀏覽器預覽鏡頭並遠端按下快門拍合照或人像。',
+      checks: ['即時螢幕鏡像', '區域網路直連', '遠端遙控快門'],
     },
     {
       badge: '步驟 4 • 投射照片、影片與檔案',
@@ -639,9 +639,9 @@ const ZH_CN: UiCopy = {
     },
     {
       badge: '步骤 3 • 屏幕镜像与实时相机',
-      title: '最高 60 FPS 镜像与远程遥控拍照',
-      desc: '通过本地 Wi-Fi 将手机画面以高帧率同步到浏览器，还可把手机架在远处，在另一台设备的浏览器中实时预览镜头并远程按下快门。',
-      checks: ['高帧率同步', '局域网 WebRTC', '远程遥控快门'],
+      title: '实时屏幕镜像与远程遥控拍照',
+      desc: '通过本地 Wi-Fi 将手机画面实时同步到浏览器，还可把手机架在远处，在另一台设备的浏览器中实时预览镜头并远程按下快门。',
+      checks: ['实时屏幕镜像', '局域网直连', '远程遥控快门'],
     },
     {
       badge: '步骤 4 • 相册影音与文件分享',

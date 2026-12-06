@@ -67,14 +67,14 @@ const EN_GUIDES: GuideItem[] = [
     shortTitle: 'iPhone to PC Browser',
     title: 'Mirror iPhone to Windows PC Browser Without Installing Software',
     excerpt:
-      'Use Screen Mirroring: Browser Cast to mirror your iPhone or iPad screen to Chrome or Edge on Windows at up to 60 FPS — zero desktop client needed.',
+      'Use Screen Mirroring: Browser Cast to mirror your iPhone or iPad screen to Chrome or Edge on Windows over local Wi-Fi — zero desktop client needed.',
     readTime: '3 min read',
-    specPill: 'Chrome / Edge • Up to 60 FPS',
+    specPill: 'Chrome / Edge • Local Wi-Fi',
     specs: [
       { label: 'Receiver App', value: 'None (Chrome / Edge)' },
-      { label: 'Frame Rate', value: 'Up to 60 FPS' },
       { label: 'Connection', value: 'Local Wi-Fi (IP / QR)' },
-      { label: 'Streaming', value: 'Local WebRTC' },
+      { label: 'Simultaneous', value: 'Up to 3 browsers' },
+      { label: 'Streaming', value: 'Local Wi-Fi' },
     ],
     steps: [
       {
@@ -461,9 +461,9 @@ const EN_GUIDES: GuideItem[] = [
     shortTitle: 'Fix Mirroring Lag',
     title: 'How to Reduce Lag & Stutter in Wireless Browser Mirroring',
     excerpt:
-      'Practical Wi-Fi and iOS settings to get smooth 60 FPS wireless browser mirroring with minimal latency.',
+      'Practical Wi-Fi and iOS settings to get smooth wireless browser mirroring with minimal latency.',
     readTime: '3 min read',
-    specPill: '5 GHz Wi-Fi • 60 FPS Tips',
+    specPill: '5 GHz Wi-Fi • Smooth Mirroring',
     specs: [
       { label: 'Recommended Band', value: '5 GHz or Wi-Fi 6' },
       { label: 'Simultaneous', value: 'Max 3 Browsers' },
@@ -585,7 +585,7 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
       badge: 'ミラーリング • Windows PC',
       shortTitle: 'iPhoneからPCブラウザへ',
       title: 'ソフト不要でiPhone画面をWindows PCのブラウザにミラーリングする方法',
-      excerpt: '受信アプリなしでChromeやEdgeに最大60FPSでiPhone/iPad画面をミラーリングできます。',
+      excerpt: '受信アプリなしでChromeやEdgeにiPhone/iPad画面をリアルタイムでミラーリングできます。',
     },
     'mirror-iphone-to-mac-browser': {
       badge: 'ミラーリング • macOS',
@@ -639,7 +639,7 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
       badge: 'トラブル対処 • 低遅延',
       shortTitle: '遅延・カクつきを改善',
       title: 'ワイヤレスブラウザミラーリングの遅延やカクつきを抑える設定ガイド',
-      excerpt: '5GHz Wi-Fiの活用や低電力モードの解除など、滑らかな60FPS配信のポイント。',
+      excerpt: '5GHz Wi-Fiの活用や低電力モードの解除など、滑らかな配信のためのポイント。',
     },
     'same-wifi-bonjour-airplayx-local': {
       badge: 'ネットワーク • ローカルWi-Fi',
@@ -659,7 +659,7 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
       badge: '미러링 • Windows PC',
       shortTitle: 'iPhone → PC 브라우저',
       title: '프로그램 설치 없이 Windows PC 브라우저로 iPhone 화면 미러링하기',
-      excerpt: '수신 앱 없이 Chrome이나 Edge에서 최대 60FPS로 iPhone/iPad 화면을 미러링하세요.',
+      excerpt: '수신 앱 없이 Chrome이나 Edge에서 iPhone/iPad 화면을 실시간으로 미러링하세요.',
     },
     'mirror-iphone-to-mac-browser': {
       badge: '미러링 • macOS',
@@ -713,7 +713,7 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
       badge: '문제 해결 • 성능',
       shortTitle: '미러링 끊김 해결',
       title: '무선 브라우저 미러링 지연 및 끊김을 줄이는 방법',
-      excerpt: '5GHz Wi-Fi 사용, 저전력 모드 해제 등 부드러운 60FPS 미러링을 위한 실용 팁.',
+      excerpt: '5GHz Wi-Fi 사용, 저전력 모드 해제 등 부드러운 미러링을 위한 실용 팁.',
     },
     'same-wifi-bonjour-airplayx-local': {
       badge: '네트워크 • 로컬 Wi-Fi',
@@ -732,7 +732,7 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
     'mirror-iphone-to-pc-browser': {
       badge: '螢幕鏡像 • Windows PC',
       shortTitle: 'iPhone 投屏到電腦瀏覽器',
-      title: '免裝軟體將 iPhone 螢幕鏡像到 Windows PC 瀏覽器 (最高 60 FPS)',
+      title: '免裝軟體將 iPhone 螢幕鏡像到 Windows PC 瀏覽器',
       excerpt: '接收端免裝 App，直接在 Chrome 或 Edge 開啟網頁即可觀看手機畫面。',
     },
     'mirror-iphone-to-mac-browser': {
@@ -786,7 +786,7 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
     'fix-iphone-screen-mirroring-lag': {
       badge: '排錯指南 • 流暢度',
       shortTitle: '解決投屏卡頓與延遲',
-      title: '如何減少無線瀏覽器投屏的延遲與卡頓，穩定維持 60 FPS',
+      title: '如何減少無線瀏覽器投屏的延遲與卡頓，保持流暢體驗',
       excerpt: '善用 5 GHz Wi-Fi、關閉低耗電模式與保持前景執行的實用檢查清單。',
     },
     'same-wifi-bonjour-airplayx-local': {
@@ -806,7 +806,7 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
     'mirror-iphone-to-pc-browser': {
       badge: '屏幕镜像 • Windows 电脑',
       shortTitle: 'iPhone 投屏到 PC 浏览器',
-      title: '免装软件将 iPhone 屏幕镜像到 Windows 电脑浏览器 (最高 60 FPS)',
+      title: '免装软件将 iPhone 屏幕镜像到 Windows 电脑浏览器',
       excerpt: '接收端免装任何客户端，直接在 Chrome 或 Edge 打开网页即可观看手机画面。',
     },
     'mirror-iphone-to-mac-browser': {
@@ -860,7 +860,7 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
     'fix-iphone-screen-mirroring-lag': {
       badge: '排查优化 • 流畅度',
       shortTitle: '解决投屏卡顿与延迟',
-      title: '如何减少无线浏览器投屏的延迟和卡顿，稳定实现 60 FPS',
+      title: '如何减少无线浏览器投屏的延迟和卡顿，保持流畅体验',
       excerpt: '切换 5 GHz Wi-Fi、关闭低电量模式以及保持前台运行的实用排查指南。',
     },
     'same-wifi-bonjour-airplayx-local': {
