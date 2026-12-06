@@ -160,7 +160,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'mirroring',
     badge: 'Smart TV • Browser',
     shortTitle: 'Smart TV Browser Cast',
-    title: 'Cast iPhone to Any Smart TV Browser with airplayx.local',
+    title: 'Cast iPhone to a Compatible Smart TV Browser with airplayx.local',
     excerpt:
       'Open http://airplayx.local or scan the QR code in your Smart TV’s built-in web browser to mirror your iPhone screen, photos, and videos wirelessly — no TV app needed.',
     readTime: '3 min read',
@@ -205,9 +205,9 @@ const EN_GUIDES: GuideItem[] = [
     category: 'camera',
     badge: 'Live Camera • Teaching & Demos',
     shortTitle: 'Live Camera to Browser',
-    title: 'Stream iPhone Live Camera to Any Browser for Teaching & Demos',
+    title: 'Stream iPhone Live Camera to a Compatible Browser for Teaching & Demos',
     excerpt:
-      'Turn your iPhone into a wireless document camera or demo cam. Stream live camera video to any browser on a projector, laptop, or TV.',
+      'Turn your iPhone into a wireless document camera or demo cam. Stream live camera video to a compatible browser on a projector, laptop, or TV.',
     readTime: '3 min read',
     specPill: 'Live Camera • Browser View',
     specs: [
@@ -250,7 +250,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'camera',
     badge: 'Live Camera • Remote Shutter',
     shortTitle: 'Remote Camera & Group Photos',
-    title: 'Live Camera & Remote Shutter: Frame Portraits & Group Photos From Any Browser',
+    title: 'Live Camera & Remote Shutter: Frame Portraits & Group Photos From a Compatible Browser',
     excerpt:
       'Mount your iPhone on a tripod, preview the live camera view in a browser on your iPad, laptop, or another phone, and tap the shutter remotely.',
     readTime: '3 min read',
@@ -295,7 +295,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'media',
     badge: 'Media • Photos & Videos',
     shortTitle: 'Photos, Live Photos & Videos',
-    title: 'Cast Photos, Live Photos & Local Videos to Any Browser',
+    title: 'Cast Photos, Live Photos & Local Videos to a Compatible Browser',
     excerpt:
       'Share album photos, Live Photos, and local videos from your iPhone straight to a TV, Mac, or PC browser for family moments on a bigger screen.',
     readTime: '3 min read',
@@ -614,7 +614,7 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
     'cast-local-videos-photos-iphone-tv': {
       badge: 'メディア • 写真・Live Photo・動画',
       shortTitle: '写真・Live Photo・動画配信',
-      title: '写真・Live Photo・ローカル動画をあらゆるブラウザへキャスト',
+      title: '写真・Live Photo・ローカル動画を対応ブラウザへキャスト',
       excerpt: 'クラウドにアップロードせず、家族の写真や動画をテレビやPCのブラウザで楽しめます。',
     },
     'cast-pdf-files-presentations-to-browser': {
@@ -670,7 +670,7 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
     'cast-iphone-to-smart-tv-browser': {
       badge: '스마트 TV • 브라우저',
       shortTitle: '스마트 TV 브라우저 캐스트',
-      title: 'airplayx.local로 모든 스마트 TV 브라우저에 iPhone 화면 띄우기',
+      title: 'airplayx.local로 호환되는 스마트 TV 브라우저에 iPhone 화면 띄우기',
       excerpt: 'TV 앱 설치 없이 내장 브라우저에서 http://airplayx.local에 접속하면 바로 미러링됩니다.',
     },
     'live-camera-stream-iphone-to-screen': {
@@ -762,7 +762,7 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
     'cast-local-videos-photos-iphone-tv': {
       badge: '相簿媒體 • 照片與影片',
       shortTitle: '相簿照片、Live Photo 與影片',
-      title: '將相簿照片、Live Photo 與本機影片投上任何瀏覽器大螢幕',
+      title: '將相簿照片、Live Photo 與本機影片投上相容瀏覽器大螢幕',
       excerpt: '一鍵把手機相簿裡的照片、實況照片與影片投上電視或電腦瀏覽器，家人重溫更盡興。',
     },
     'cast-pdf-files-presentations-to-browser': {
