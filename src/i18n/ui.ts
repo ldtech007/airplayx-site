@@ -71,7 +71,7 @@ export interface UiCopy {
 }
 
 const EN: UiCopy = {
-  seoTitle: 'Screen Mirroring: Browser Cast (AirPlayX) — Mirror iPhone to Any Browser',
+  seoTitle: 'Screen Mirroring: Browser Cast (AirPlayX) — Mirror iPhone to a Compatible Browser',
   seoDescription:
     'Share your iPhone or iPad screen, live camera, photos, Live Photos, videos, and files directly to any compatible browser (Chrome, Safari, Edge, TV browser) on local Wi-Fi — zero receiver app needed.',
   navGuides: 'Guides',
@@ -79,7 +79,7 @@ const EN: UiCopy = {
   navPricing: 'Pricing',
   navGetApp: 'Get the app',
   heroPill: '100% Local Wi-Fi • No Receiver App Needed',
-  heroTitle: 'Screen Mirroring: Browser Cast — iPhone to any browser',
+  heroTitle: 'Screen Mirroring: Browser Cast — iPhone to a compatible browser',
   heroLead:
     'Share your iPhone or iPad screen, live camera with remote shutter, photos, videos, and PDFs directly to any compatible browser on your TV, Mac, Windows PC, or tablet — zero receiver app to install.',
   ctaAppStoreSmall: 'Download on the',
@@ -116,7 +116,7 @@ const EN: UiCopy = {
     },
   ],
   howEyebrow: 'How it works',
-  howTitle: 'Three steps from iPhone to any browser screen.',
+  howTitle: 'Three steps from iPhone to a compatible browser screen.',
   howSub:
     'Built around local Wi-Fi browser casting — open a compatible browser on any TV, computer, iPad, or phone with nothing to install on the receiver.',
   howSteps: [
@@ -165,7 +165,7 @@ const EN: UiCopy = {
   guideCountTemplate: 'Showing {shown} of {total} guides',
   guideChecklistTitle: 'Quick checklist before you start',
   keepReading: 'Keep reading',
-  calloutTitle: 'Cast your iPhone to any browser in seconds.',
+  calloutTitle: 'Cast your iPhone to a compatible browser in seconds.',
   calloutDesc:
     'Download Screen Mirroring: Browser Cast (AirPlayX) free — no receiver app required on your TV, Mac, or PC.',
   pricingEyebrow: 'Transparent Pricing',
@@ -225,7 +225,7 @@ const JA: UiCopy = {
   navPricing: '料金',
   navGetApp: 'アプリを入手',
   heroPill: '100% ローカルWi-Fi • 受信アプリ不要',
-  heroTitle: 'Screen Mirroring: Browser Cast — あらゆるブラウザへ投映',
+  heroTitle: 'Screen Mirroring: Browser Cast — 対応ブラウザへ投映',
   heroLead:
     'テレビ・Windows PC・Mac・iPadのブラウザを開くだけ。受信側のアプリ導入なしで、iPhoneの画面ミラーリング、遠隔シャッター付きライブカメラ、写真・動画・PDF共有がすぐ使えます。',
   ctaExploreGuides: '12のガイドを見る',
@@ -253,7 +253,7 @@ const JA: UiCopy = {
   guideCountTemplate: '{total}件中 {shown}件を表示',
   guideChecklistTitle: '開始前チェックリスト',
   keepReading: '関連ガイド',
-  calloutTitle: '数秒でiPhoneをあらゆるブラウザ画面へ。',
+  calloutTitle: '数秒でiPhoneを対応ブラウザ画面へ。',
   calloutDesc: '受信アプリは一切不要。毎日の無料枠ですぐにお試しいただけます。',
   pricingEyebrow: '明朗な料金',
   pricingTitle: 'シンプルなプランと毎日の無料枠。',
@@ -273,7 +273,7 @@ const JA: UiCopy = {
 
 const KO: UiCopy = {
   ...EN,
-  seoTitle: 'Screen Mirroring: Browser Cast (AirPlayX) — 모든 브라우저로 iPhone 화면 미러링',
+  seoTitle: 'Screen Mirroring: Browser Cast (AirPlayX) — 호환 브라우저로 iPhone 화면 미러링',
   seoDescription:
     '수신 앱 설치 없이 같은 Wi-Fi의 Chrome·Safari·Edge 및 TV 브라우저로 iPhone/iPad 화면, 라이브 카메라, 사진, 동영상, PDF 파일을 바로 캐스트하세요.',
   navGuides: '가이드',
@@ -316,7 +316,7 @@ const KO: UiCopy = {
 
 const ES: UiCopy = {
   ...EN,
-  seoTitle: 'Screen Mirroring: Browser Cast (AirPlayX) — Duplica tu iPhone en cualquier navegador',
+  seoTitle: 'Screen Mirroring: Browser Cast (AirPlayX) — Duplica tu iPhone en un navegador compatible',
   seoDescription:
     'Comparte la pantalla de tu iPhone o iPad, cámara en vivo, fotos, videos y PDFs en cualquier navegador compatible (Chrome, Safari, Edge o TV) bajo el mismo Wi-Fi, sin instalar apps receptoras.',
   navGuides: 'Guías',
@@ -333,7 +333,7 @@ const ES: UiCopy = {
   demoPause: '❚❚ Pausar demo',
   demoPlay: '▶ Reproducir demo',
   howEyebrow: 'Cómo funciona',
-  howTitle: 'Tres pasos del iPhone a cualquier navegador.',
+  howTitle: 'Tres pasos del iPhone a un navegador compatible.',
   guidesEyebrow: 'Guías de Browser Cast',
   guidesTitle: 'Cada dispositivo, navegador y uso explicado.',
   catAll: 'Todas',
@@ -358,7 +358,7 @@ const ES: UiCopy = {
 
 const DE: UiCopy = {
   ...EN,
-  seoTitle: 'Screen Mirroring: Browser Cast (AirPlayX) — iPhone in jeden Browser spiegeln',
+  seoTitle: 'Screen Mirroring: Browser Cast (AirPlayX) — iPhone in einen kompatiblen Browser spiegeln',
   seoDescription:
     'Teile iPhone- oder iPad-Bildschirm, Live-Kamera, Fotos, Videos und PDFs direkt in jeden kompatiblen Browser (Chrome, Safari, Edge, TV-Browser) im selben WLAN — ohne Empfänger-App.',
   navGuides: 'Anleitungen',
@@ -366,7 +366,7 @@ const DE: UiCopy = {
   navPricing: 'Preise',
   navGetApp: 'App laden',
   heroPill: '100% Lokales WLAN • Keine Empfänger-App',
-  heroTitle: 'Screen Mirroring: Browser Cast — iPhone in jeden Browser',
+  heroTitle: 'Screen Mirroring: Browser Cast — iPhone in einen kompatiblen Browser',
   heroLead:
     'Öffne einfach den Browser auf TV, Windows-PC, Mac oder iPad im selben WLAN. Spiegle deinen Bildschirm, nutze die Live-Kamera mit Fernauslöser und teile Fotos, Videos oder PDFs ganz ohne Zusatz-App.',
   ctaExploreGuides: '12 Anleitungen ansehen',
@@ -375,7 +375,7 @@ const DE: UiCopy = {
   demoPause: '❚❚ Demo pausieren',
   demoPlay: '▶ Demo abspielen',
   howEyebrow: 'So funktioniert’s',
-  howTitle: 'In drei Schritten vom iPhone in jeden Browser.',
+  howTitle: 'In drei Schritten vom iPhone in einen kompatiblen Browser.',
   guidesEyebrow: 'Anleitungen',
   guidesTitle: 'Jedes Gerät, jeder Browser und jedes Szenario erklärt.',
   catAll: 'Alle',
@@ -400,7 +400,7 @@ const DE: UiCopy = {
 
 const FR: UiCopy = {
   ...EN,
-  seoTitle: 'Screen Mirroring: Browser Cast (AirPlayX) — iPhone vers tout navigateur',
+  seoTitle: 'Screen Mirroring: Browser Cast (AirPlayX) — iPhone vers un navigateur compatible',
   seoDescription:
     'Partagez l’écran de votre iPhone ou iPad, la caméra en direct, vos photos, vidéos et PDF vers n’importe quel navigateur compatible (Chrome, Safari, Edge, TV) sur le même Wi-Fi, sans app réceptrice.',
   navGuides: 'Guides',
@@ -408,7 +408,7 @@ const FR: UiCopy = {
   navPricing: 'Tarifs',
   navGetApp: 'Télécharger',
   heroPill: '100% Wi-Fi Local • Sans App Réceptrice',
-  heroTitle: 'Screen Mirroring: Browser Cast — vers tout navigateur',
+  heroTitle: 'Screen Mirroring: Browser Cast — vers un navigateur compatible',
   heroLead:
     'Ouvrez simplement le navigateur de votre TV, PC Windows, Mac ou iPad sur le même Wi-Fi. Partagez écran, caméra en direct avec déclencheur à distance, photos, vidéos et PDF sans rien installer.',
   ctaExploreGuides: 'Voir les 12 guides',
@@ -417,7 +417,7 @@ const FR: UiCopy = {
   demoPause: '❚❚ Mettre en pause',
   demoPlay: '▶ Lire la démo',
   howEyebrow: 'Fonctionnement',
-  howTitle: 'Trois étapes de l’iPhone à n’importe quel navigateur.',
+  howTitle: 'Trois étapes de l’iPhone à un navigateur compatible.',
   guidesEyebrow: 'Guides',
   guidesTitle: 'Chaque appareil, navigateur et usage expliqués.',
   catAll: 'Tous',
@@ -442,7 +442,7 @@ const FR: UiCopy = {
 
 const PT_BR: UiCopy = {
   ...EN,
-  seoTitle: 'Screen Mirroring: Browser Cast (AirPlayX) — Espelhe o iPhone em qualquer navegador',
+  seoTitle: 'Screen Mirroring: Browser Cast (AirPlayX) — Espelhe o iPhone em um navegador compatível',
   seoDescription:
     'Compartilhe a tela do iPhone ou iPad, câmera ao vivo, fotos, vídeos e PDFs diretamente em qualquer navegador compatível (Chrome, Safari, Edge ou TV) no mesmo Wi-Fi, sem instalar app receptor.',
   navGuides: 'Guias',
@@ -450,7 +450,7 @@ const PT_BR: UiCopy = {
   navPricing: 'Preços',
   navGetApp: 'Baixar app',
   heroPill: '100% Wi-Fi Local • Sem App Receptor',
-  heroTitle: 'Screen Mirroring: Browser Cast — do iPhone para qualquer navegador',
+  heroTitle: 'Screen Mirroring: Browser Cast — do iPhone para um navegador compatível',
   heroLead:
     'Abra o navegador da sua TV, PC Windows, Mac ou iPad no mesmo Wi-Fi. Compartilhe tela, câmera ao vivo com disparo remoto, fotos, vídeos e PDFs sem instalar nenhum aplicativo receptor.',
   ctaExploreGuides: 'Ver 12 guias',
@@ -459,7 +459,7 @@ const PT_BR: UiCopy = {
   demoPause: '❚❚ Pausar demo',
   demoPlay: '▶ Reproduzir demo',
   howEyebrow: 'Como funciona',
-  howTitle: 'Três passos do iPhone para qualquer navegador.',
+  howTitle: 'Três passos do iPhone para um navegador compatível.',
   guidesEyebrow: 'Guias',
   guidesTitle: 'Cada dispositivo, navegador e uso explicado.',
   catAll: 'Todos',
@@ -527,7 +527,7 @@ const ZH_TW: UiCopy = {
     },
   ],
   howEyebrow: '運作方式',
-  howTitle: '三個步驟，從 iPhone 投上任何瀏覽器大螢幕。',
+  howTitle: '三個步驟，從 iPhone 投上相容瀏覽器大螢幕。',
   howSub: '專為純瀏覽器區域網路投影設計，不依賴接收端軟體，打開相容瀏覽器即可立即觀看。',
   howSteps: [
     { title: '連上同一個 Wi-Fi', desc: '將投屏手機與接收端（電視、Windows/Mac 電腦、iPad 或手機）連到同一個區域網路。' },
@@ -560,7 +560,7 @@ const ZH_TW: UiCopy = {
   guideCountTemplate: '顯示 {shown} / {total} 篇指南',
   guideChecklistTitle: '開始前快速檢查',
   keepReading: '延伸閱讀',
-  calloutTitle: '幾秒鐘內，把 iPhone 投上任何瀏覽器大螢幕。',
+  calloutTitle: '幾秒鐘內，把 iPhone 投上相容瀏覽器大螢幕。',
   calloutDesc: '立即免費下載體驗，電視、Mac、PC 瀏覽器打開就能看，免裝任何接收端 App。',
   pricingEyebrow: '透明定價',
   pricingTitle: '簡單明瞭的 Pro 方案，搭配每日免費額度。',
@@ -651,7 +651,7 @@ const ZH_CN: UiCopy = {
     },
   ],
   howEyebrow: '使用方法',
-  howTitle: '三步快速开始，把手机投上任何浏览器大屏。',
+  howTitle: '三步快速开始，把手机投上兼容浏览器大屏。',
   howSub: '专注纯浏览器局域网投屏，电视、电脑、平板与手机打开兼容浏览器即可观看，无需安装任何接收端软件。',
   howSteps: [
     { title: '连接同一 Wi-Fi', desc: '将投屏手机与接收设备（电视、Windows / Mac 电脑、iPad 或手机）连接到同一 Wi-Fi 或局域网。' },
@@ -684,7 +684,7 @@ const ZH_CN: UiCopy = {
   guideCountTemplate: '当前显示 {shown} / {total} 篇指南',
   guideChecklistTitle: '开始前快速检查清单',
   keepReading: '继续阅读',
-  calloutTitle: '几秒钟内，把 iPhone 投上任何浏览器大屏。',
+  calloutTitle: '几秒钟内，把 iPhone 投上兼容浏览器大屏。',
   calloutDesc: '立即免费下载「投屏了么」，电视、Mac、PC 打开浏览器就能看，接收端免装任何客户端。',
   pricingEyebrow: '透明定价',
   pricingTitle: '灵活的 Pro 方案，搭配每日免费体验额度。',
