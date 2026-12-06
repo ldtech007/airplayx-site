@@ -71,9 +71,9 @@ export interface UiCopy {
 }
 
 const EN: UiCopy = {
-  seoTitle: 'Screen Mirroring: Browser Cast (AirPlayX) — Mirror iPhone to a Compatible Browser',
+  seoTitle: 'Screen Mirroring: Browser Cast (AirPlayX) for iPhone',
   seoDescription:
-    'Share your iPhone or iPad screen, live camera, photos, Live Photos, videos, and files directly to any compatible browser (Chrome, Safari, Edge, TV browser) on local Wi-Fi — zero receiver app needed.',
+    'Share your iPhone or iPad screen, live camera, photos, and videos to a compatible browser (Chrome, Safari, Edge, TV) on local Wi-Fi — no receiver app needed.',
   navGuides: 'Guides',
   navHow: 'How it works',
   navPricing: 'Pricing',
@@ -217,7 +217,7 @@ const EN: UiCopy = {
 
 const JA: UiCopy = {
   ...EN,
-  seoTitle: 'Screen Mirroring: Browser Cast (AirPlayX) — ブラウザへiPhone画面をミラーリング',
+  seoTitle: 'Screen Mirroring: Browser Cast (AirPlayX) — iPhone画面ミラーリング',
   seoDescription:
     '受信アプリ不要！同じWi-Fi内のChrome・Safari・Edgeやテレビブラウザへ、iPhone/iPadの画面・ライブカメラ・写真・Live Photo・動画・PDFを直接キャスト。',
   navGuides: 'ガイド',
@@ -273,7 +273,7 @@ const JA: UiCopy = {
 
 const KO: UiCopy = {
   ...EN,
-  seoTitle: 'Screen Mirroring: Browser Cast (AirPlayX) — 호환 브라우저로 iPhone 화면 미러링',
+  seoTitle: 'Screen Mirroring: Browser Cast (AirPlayX) — 호환 브라우저로 미러링',
   seoDescription:
     '수신 앱 설치 없이 같은 Wi-Fi의 Chrome·Safari·Edge 및 TV 브라우저로 iPhone/iPad 화면, 라이브 카메라, 사진, 동영상, PDF 파일을 바로 캐스트하세요.',
   navGuides: '가이드',
@@ -316,9 +316,9 @@ const KO: UiCopy = {
 
 const ES: UiCopy = {
   ...EN,
-  seoTitle: 'Screen Mirroring: Browser Cast (AirPlayX) — Duplica tu iPhone en un navegador compatible',
+  seoTitle: 'Duplica tu iPhone en un navegador compatible — AirPlayX',
   seoDescription:
-    'Comparte la pantalla de tu iPhone o iPad, cámara en vivo, fotos, videos y PDFs en cualquier navegador compatible (Chrome, Safari, Edge o TV) bajo el mismo Wi-Fi, sin instalar apps receptoras.',
+    'Comparte la pantalla de tu iPhone o iPad, cámara en vivo, fotos y videos en un navegador compatible (Chrome, Safari, Edge, TV) por Wi-Fi, sin apps receptoras.',
   navGuides: 'Guías',
   navHow: 'Cómo funciona',
   navPricing: 'Precios',
@@ -358,9 +358,9 @@ const ES: UiCopy = {
 
 const DE: UiCopy = {
   ...EN,
-  seoTitle: 'Screen Mirroring: Browser Cast (AirPlayX) — iPhone in einen kompatiblen Browser spiegeln',
+  seoTitle: 'iPhone in einen kompatiblen Browser spiegeln — AirPlayX',
   seoDescription:
-    'Teile iPhone- oder iPad-Bildschirm, Live-Kamera, Fotos, Videos und PDFs direkt in jeden kompatiblen Browser (Chrome, Safari, Edge, TV-Browser) im selben WLAN — ohne Empfänger-App.',
+    'Teile iPhone-/iPad-Bildschirm, Live-Kamera, Fotos, Videos und PDFs in jeden kompatiblen Browser (Chrome, Safari, Edge, TV) im selben WLAN — ohne Empfänger-App.',
   navGuides: 'Anleitungen',
   navHow: 'So funktioniert’s',
   navPricing: 'Preise',
@@ -400,9 +400,9 @@ const DE: UiCopy = {
 
 const FR: UiCopy = {
   ...EN,
-  seoTitle: 'Screen Mirroring: Browser Cast (AirPlayX) — iPhone vers un navigateur compatible',
+  seoTitle: 'iPhone vers un navigateur compatible — AirPlayX',
   seoDescription:
-    'Partagez l’écran de votre iPhone ou iPad, la caméra en direct, vos photos, vidéos et PDF vers n’importe quel navigateur compatible (Chrome, Safari, Edge, TV) sur le même Wi-Fi, sans app réceptrice.',
+    'Partagez l’écran iPhone ou iPad, caméra en direct, photos et vidéos vers un navigateur compatible (Chrome, Safari, Edge, TV) via Wi-Fi, sans app réceptrice.',
   navGuides: 'Guides',
   navHow: 'Fonctionnement',
   navPricing: 'Tarifs',
@@ -442,9 +442,9 @@ const FR: UiCopy = {
 
 const PT_BR: UiCopy = {
   ...EN,
-  seoTitle: 'Screen Mirroring: Browser Cast (AirPlayX) — Espelhe o iPhone em um navegador compatível',
+  seoTitle: 'Espelhe o iPhone em um navegador compatível — AirPlayX',
   seoDescription:
-    'Compartilhe a tela do iPhone ou iPad, câmera ao vivo, fotos, vídeos e PDFs diretamente em qualquer navegador compatível (Chrome, Safari, Edge ou TV) no mesmo Wi-Fi, sem instalar app receptor.',
+    'Compartilhe a tela do iPhone ou iPad, câmera ao vivo, fotos e vídeos em um navegador compatível (Chrome, Safari, Edge, TV) no mesmo Wi-Fi, sem app receptor.',
   navGuides: 'Guias',
   navHow: 'Como funciona',
   navPricing: 'Preços',
