@@ -55,6 +55,7 @@ export const GUIDE_SLUGS = [
   'fix-iphone-screen-mirroring-lag',
   'same-wifi-bonjour-airplayx-local',
   'private-local-wifi-screen-mirroring',
+  'mirror-iphone-to-hotel-tv-browser',
 ] as const;
 
 export type GuideSlug = (typeof GUIDE_SLUGS)[number];
@@ -577,6 +578,64 @@ const EN_GUIDES: GuideItem[] = [
       },
     ],
   },
+  {
+    slug: 'mirror-iphone-to-hotel-tv-browser',
+    category: 'mirroring',
+    badge: 'Mirroring • Hotel TV',
+    shortTitle: 'iPhone to Hotel TV',
+    title: 'Mirror iPhone to a Hotel TV Browser: No Apple TV Needed',
+    excerpt:
+      'Yes — open the hotel TV’s built-in browser and connect it to Screen Mirroring: Browser Cast over the room Wi-Fi or your iPhone hotspot. No Apple TV, no cables, and no extra app on the TV.',
+    readTime: '4 min read',
+    specPill: 'Hotel TV Browser • Wi-Fi or Hotspot',
+    specs: [
+      { label: 'Receiver App', value: 'None (TV Browser)' },
+      { label: 'Network', value: 'Hotel Wi-Fi or iPhone Hotspot' },
+      { label: 'Connection', value: 'Local address or QR code' },
+      { label: 'Simultaneous', value: 'Up to 3 browsers' },
+    ],
+    steps: [
+      {
+        title: 'Check the hotel TV has a usable web browser',
+        body: 'Most modern hotel TVs (Samsung, LG, Sony, Android TV) have a built-in web browser — open it and confirm you can type a web address. If the TV is locked to a hotel portal with no browser, use your laptop’s browser instead.',
+      },
+      {
+        title: 'Connect your iPhone and the TV to the same network',
+        body: 'Join both devices to the hotel Wi-Fi first. Hotel networks often isolate devices from each other, so if the TV cannot reach your phone, open the numeric IP address shown in the app instead of http://airplayx.local.',
+      },
+      {
+        title: 'If hotel Wi-Fi blocks device-to-device traffic, use your iPhone Personal Hotspot',
+        body: 'Turn on Personal Hotspot on your iPhone and connect the TV to it. Your phone and the TV now share a local network, so open the address shown in the app in the TV browser. The mirrored stream travels directly between the two devices over that local network.',
+      },
+      {
+        title: 'Open the address in the TV browser and start Screen Mirroring',
+        body: 'Scan the QR code or type the local address into the TV browser, then choose Screen Mirroring in Screen Mirroring: Browser Cast and start iOS Screen Broadcast. Your iPhone screen appears on the hotel TV within seconds.',
+      },
+      {
+        title: 'Watch your photos, videos, and apps on the big screen',
+        body: 'Show trip photos, downloaded videos, maps, or a presentation from your phone. Note that some streaming apps block screen capture, so protected playback may show a black screen — your own photos and videos play fine.',
+      },
+    ],
+    checklist: [
+      'Allow Local Network permission for the app in iOS Settings.',
+      'If the TV browser cannot resolve airplayx.local, use the numeric IP address shown in the app.',
+      'Keep your iPhone screen awake — iOS pauses screen capture when the device locks.',
+    ],
+    faqs: [
+      {
+        q: 'Do I need an Apple TV or Chromecast in the hotel room?',
+        a: 'No. The hotel TV’s built-in browser is the receiver — just open the local address shown in the app. No extra hardware or TV app is needed.',
+      },
+      {
+        q: 'Will hotel Wi-Fi work, or do I need my Personal Hotspot?',
+        a: 'Try the hotel Wi-Fi first. If the TV cannot see your iPhone — common when the network isolates devices — switch the TV to your iPhone Personal Hotspot and use the numeric IP address shown in the app.',
+      },
+      {
+        q: 'Does mirroring over a hotspot use up my mobile data?',
+        a: 'The mirrored screen travels directly between your iPhone and the TV over the local hotspot network, so the stream itself does not use mobile data. Anything the TV itself loads from the internet while on your hotspot does use data, so keep the TV’s own streaming apps closed while you mirror.',
+      },
+    ],
+  },
 ];
 
 const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, LocalizedGuideOverride>>>> = {
@@ -963,6 +1022,53 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
         {
           q: "なぜアプリは「ローカルネットワーク」の許可を求めるのですか？",
           a: "iOSでは、アプリがローカルWebページをホストしてWi-Fi上のブラウザへ直接配信するために「ローカルネットワーク」許可が必要なためです。"
+        },
+      ],
+    },
+    'mirror-iphone-to-hotel-tv-browser': {
+      badge: "ミラーリング • ホテルTV",
+      shortTitle: "iPhoneからホテルTVへ",
+      title: "ホテルのテレビのブラウザにiPhone画面をミラーリングする方法：Apple TV不要",
+      excerpt: "ホテルTV内蔵のブラウザを開き、客室Wi-FiかiPhoneのテザリングで「Screen Mirroring: Browser Cast」に接続するだけ。Apple TVもケーブルも、テレビ側のアプリも不要です。",
+      steps: [
+        {
+          title: "ホテルのテレビに使えるブラウザがあるか確認する",
+          body: "最近のホテルTV（Samsung、LG、Sony、Android TV）の多くはWebブラウザを内蔵しています。ブラウザを開き、URLを入力できるか確認してください。ホテルのポータル画面に固定されてブラウザが使えない場合は、ノートPCのブラウザを使いましょう。"
+        },
+        {
+          title: "iPhoneとテレビを同じネットワークに接続する",
+          body: "まず両方をホテルのWi-Fiにつなぎます。ホテルのWi-Fiは端末同士の通信を分離していることが多く、その場合は http://airplayx.local が解決できないことがあります。そのときはアプリに表示された数字のIPアドレスを使ってください。"
+        },
+        {
+          title: "ホテルWi-Fiで端末同士がつながらない場合はiPhoneのテザリングを使う",
+          body: "iPhoneで「インターネット共有」をオンにして、テレビをそのテザリングに接続します。iPhoneとテレビが同じローカルネットワークになるので、テレビのブラウザでアプリに表示されたアドレスを開いてください。ミラーリングの映像は2台の間を直接行き来します。"
+        },
+        {
+          title: "テレビのブラウザでアドレスを開き、スクリーンミラーリングを開始する",
+          body: "QRコードを読み取るか、テレビのブラウザにローカルアドレスを入力し、アプリで「スクリーンミラーリング」を選んでiOSの画面ブロードキャストを開始します。数秒でiPhoneの画面がホテルのテレビに映ります。"
+        },
+        {
+          title: "写真や動画、アプリを大画面で見る",
+          body: "旅行の写真、ダウンロード済みの動画、地図、プレゼン資料などを大画面で表示できます。一部の動画配信アプリは画面キャプチャをブロックするため、保護された再生画面が真っ黒になる場合があります。自分の写真や動画はそのまま映せます。"
+        },
+      ],
+      checklist: [
+        "iOSの設定でアプリの「ローカルネットワーク」許可をオンにする。",
+        "テレビのブラウザで airplayx.local が開けない場合は、アプリに表示された数字のIPアドレスを使う。",
+        "iPhoneの画面を点けたままにする。ロックするとiOSが画面キャプチャを一時停止します。",
+      ],
+      faqs: [
+        {
+          q: "ホテルの部屋にApple TVやChromecastは必要ですか？",
+          a: "不要です。ホテルTV内蔵のブラウザが受信側になります。アプリに表示されたローカルアドレスを開くだけで、追加の機器やテレビ用アプリは必要ありません。"
+        },
+        {
+          q: "ホテルのWi-Fiで使えますか？テザリングが必要ですか？",
+          a: "まずはホテルのWi-Fiをお試しください。ネットワークが端末同士を分離していてテレビからiPhoneが見えない場合は、テレビをiPhoneのテザリングに切り替え、アプリに表示された数字のIPアドレスを使ってください。"
+        },
+        {
+          q: "テザリングでミラーリングするとモバイルデータを使いますか？",
+          a: "ミラーリングの映像はiPhoneとテレビの間のローカルネットワークを直接行き来するため、映像そのものはモバイルデータを使いません。ただしテザリング中にテレビ自体がインターネットから読み込むものはデータ通信を使うので、ミラーリング中はテレビ側の動画アプリなどは閉じておきましょう。"
         },
       ],
     },
@@ -1353,6 +1459,53 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
         },
       ],
     },
+    'mirror-iphone-to-hotel-tv-browser': {
+      badge: "미러링 • 호텔 TV",
+      shortTitle: "iPhone → 호텔 TV",
+      title: "Apple TV 없이 호텔 TV 브라우저로 iPhone 화면 미러링하기",
+      excerpt: "호텔 TV 내장 브라우저를 열고 객실 Wi-Fi나 iPhone 핫스팟으로 Screen Mirroring: Browser Cast에 연결하세요. Apple TV도, 케이블도, TV용 앱도 필요 없습니다.",
+      steps: [
+        {
+          title: "호텔 TV에 사용 가능한 웹 브라우저가 있는지 확인하기",
+          body: "요즘 호텔 TV(Samsung, LG, Sony, Android TV) 대부분은 웹 브라우저를 내장하고 있습니다. 브라우저를 열어 웹 주소를 입력할 수 있는지 확인하세요. 호텔 포털 화면에만 고정되어 브라우저를 쓸 수 없다면 노트북 브라우저를 대신 사용하세요."
+        },
+        {
+          title: "iPhone과 TV를 같은 네트워크에 연결하기",
+          body: "먼저 두 기기를 호텔 Wi-Fi에 연결하세요. 호텔 Wi-Fi는 기기 간 통신을 차단하는 경우가 많아, 그럴 때는 http://airplayx.local이 열리지 않을 수 있습니다. 이때는 앱에 표시된 숫자 IP 주소를 사용하세요."
+        },
+        {
+          title: "호텔 Wi-Fi에서 기기 간 연결이 안 되면 iPhone 개인용 핫스팟 사용하기",
+          body: "iPhone에서 개인용 핫스팟을 켜고 TV를 핫스팟에 연결하세요. iPhone과 TV가 같은 로컬 네트워크가 되므로, TV 브라우저에서 앱에 표시된 주소를 열면 됩니다. 미러링 영상은 두 기기 사이를 직접 오갑니다."
+        },
+        {
+          title: "TV 브라우저에서 주소를 열고 화면 미러링 시작하기",
+          body: "QR 코드를 스캔하거나 TV 브라우저에 로컬 주소를 입력한 뒤, Screen Mirroring: Browser Cast에서 화면 미러링을 선택하고 iOS 화면 송출을 시작하세요. 몇 초 안에 iPhone 화면이 호텔 TV에 나타납니다."
+        },
+        {
+          title: "사진, 동영상, 앱을 큰 화면으로 보기",
+          body: "여행 사진, 다운로드한 동영상, 지도, 발표 자료를 큰 화면으로 볼 수 있습니다. 일부 동영상 앱은 화면 캡처를 차단하므로 보호된 재생 화면이 검게 나올 수 있습니다. 본인의 사진과 동영상은 그대로 재생됩니다."
+        },
+      ],
+      checklist: [
+        "iOS 설정에서 앱의 로컬 네트워크 권한을 허용하세요.",
+        "TV 브라우저에서 airplayx.local이 열리지 않으면 앱에 표시된 숫자 IP 주소를 사용하세요.",
+        "iPhone 화면을 켠 상태로 두세요. 기기를 잠그면 iOS가 화면 캡처를 일시 중지합니다.",
+      ],
+      faqs: [
+        {
+          q: "호텔 객실에 Apple TV나 Chromecast가 필요한가요?",
+          a: "아니요. 호텔 TV 내장 브라우저가 수신기 역할을 합니다. 앱에 표시된 로컬 주소를 열기만 하면 되며, 별도의 기기나 TV 앱은 필요 없습니다."
+        },
+        {
+          q: "호텔 Wi-Fi로 되나요, 아니면 개인용 핫스팟이 필요한가요?",
+          a: "먼저 호텔 Wi-Fi를 시도해 보세요. 네트워크가 기기를 격리해 TV에서 iPhone이 보이지 않으면, TV를 iPhone 개인용 핫스팟으로 전환하고 앱에 표시된 숫자 IP 주소를 사용하세요."
+        },
+        {
+          q: "핫스팟으로 미러링하면 모바일 데이터가 소진되나요?",
+          a: "미러링 영상은 iPhone과 TV 사이의 로컬 핫스팟 네트워크를 직접 오가므로, 영상 자체는 모바일 데이터를 사용하지 않습니다. 다만 핫스팟에 연결된 상태에서 TV 자체가 인터넷에서 불러오는 콘텐츠는 데이터를 사용하므로, 미러링 중에는 TV의 동영상 앱을 닫아 두는 것이 좋습니다."
+        },
+      ],
+    },
   },
   'zh-tw': {
     'mirror-iphone-to-pc-browser': {
@@ -1737,6 +1890,53 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
         {
           q: "為什麼 App 會要求「本地網路」權限？",
           a: "iOS 規定 App 必須取得本地網路權限，才能託管本地網頁並直接串流到您 Wi-Fi 上的瀏覽器。"
+        },
+      ],
+    },
+    'mirror-iphone-to-hotel-tv-browser': {
+      badge: '鏡像 • 飯店電視',
+      shortTitle: 'iPhone 到飯店電視',
+      title: '不用 Apple TV，把 iPhone 畫面鏡像到飯店電視瀏覽器的方法',
+      excerpt: '打開飯店電視內建的瀏覽器，透過客房 Wi-Fi 或 iPhone 個人熱點連上 Screen Mirroring: Browser Cast 即可。不需要 Apple TV、不用接線，電視上也不必再裝 App。',
+      steps: [
+        {
+          title: '先確認飯店電視有可用的瀏覽器',
+          body: '多數新型飯店電視（Samsung、LG、Sony、Android TV）都內建瀏覽器。打開瀏覽器，確認可以輸入網址。如果電視被鎖在飯店入口頁面、沒有瀏覽器可用，改用筆電的瀏覽器。'
+        },
+        {
+          title: '把 iPhone 和電視連上同一個網路',
+          body: '先讓兩台裝置都連上飯店 Wi-Fi。飯店網路常常會隔離裝置彼此之間的連線，如果電視連不上手機，請改用 App 顯示的數字 IP 位址，不要用 http://airplayx.local。'
+        },
+        {
+          title: '飯店 Wi-Fi 擋住裝置互連時，改用 iPhone 個人熱點',
+          body: '在 iPhone 上開啟「個人熱點」，再把電視連上這個熱點。手機和電視就處在同一個區域網路了，在電視瀏覽器打開 App 顯示的位址即可。鏡像畫面直接在兩台裝置之間傳輸。'
+        },
+        {
+          title: '在電視瀏覽器打開位址，開始螢幕鏡像',
+          body: '掃描 QR Code，或在電視瀏覽器輸入區域位址，接著在 Screen Mirroring: Browser Cast 裡選擇「螢幕鏡像」，再啟動 iOS 螢幕廣播。幾秒鐘後 iPhone 畫面就會出現在飯店電視上。'
+        },
+        {
+          title: '在大螢幕上看照片、影片和 App',
+          body: '可以直接在大螢幕上秀旅行照片、下載好的影片、地圖或簡報。部分影音 App 會阻擋螢幕擷取，受保護的播放畫面可能一片黑；自己的照片和影片則可以正常播放。'
+        },
+      ],
+      checklist: [
+        '在 iOS「設定」裡允許 App 取用「區域網路」。',
+        '電視瀏覽器打不開 airplayx.local 時，改用 App 顯示的數字 IP 位址。',
+        '鏡像時讓 iPhone 螢幕保持開啟，鎖定後 iOS 會暫停螢幕擷取。',
+      ],
+      faqs: [
+        {
+          q: '飯店房間裡需要 Apple TV 或 Chromecast 嗎？',
+          a: '不需要。飯店電視內建的瀏覽器就是接收端，只要打開 App 顯示的區域位址即可，不需要額外硬體，也不必在電視上裝 App。'
+        },
+        {
+          q: '飯店 Wi-Fi 就能用嗎，還是需要開個人熱點？',
+          a: '先試飯店 Wi-Fi。如果電視看不到 iPhone（飯店網路隔離裝置時很常見），就把電視改連 iPhone 個人熱點，並使用 App 顯示的數字 IP 位址。'
+        },
+        {
+          q: '用熱點鏡像會耗用行動數據嗎？',
+          a: '鏡像畫面直接在 iPhone 和電視之間的熱點區域網路傳輸，畫面本身不會耗用行動數據。但電視自己在熱點上從網路載入的內容會用數據，鏡像時請先關掉電視上的影音 App。'
         },
       ],
     },
@@ -2127,6 +2327,53 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
         },
       ],
     },
+    'mirror-iphone-to-hotel-tv-browser': {
+      badge: '投屏 • 酒店电视',
+      shortTitle: 'iPhone 到酒店电视',
+      title: '不用 Apple TV，把 iPhone 画面投到酒店电视浏览器的方法',
+      excerpt: '打开酒店电视自带的浏览器，通过客房 Wi-Fi 或 iPhone 个人热点连上 Screen Mirroring: Browser Cast 就行。不需要 Apple TV、不用接线，电视上也不必再装 App。',
+      steps: [
+        {
+          title: '先确认酒店电视有可用的浏览器',
+          body: '多数新型酒店电视（Samsung、LG、Sony、Android TV）都自带浏览器。打开浏览器，确认可以输入网址。如果电视被锁在酒店入口页面、没有浏览器可用，改用笔记本的浏览器。'
+        },
+        {
+          title: '把 iPhone 和电视连上同一个网络',
+          body: '先让两台设备都连上酒店 Wi-Fi。酒店网络常常会隔离设备之间的连接，如果电视连不上手机，请改用 App 显示的数字 IP 地址，不要用 http://airplayx.local。'
+        },
+        {
+          title: '酒店 Wi-Fi 挡住设备互连时，改用 iPhone 个人热点',
+          body: '在 iPhone 上开启“个人热点”，再把电视连上这个热点。手机和电视就处在同一个局域网了，在电视浏览器打开 App 显示的地址即可。投屏画面直接在两台设备之间传输。'
+        },
+        {
+          title: '在电视浏览器打开地址，开始屏幕镜像',
+          body: '扫描二维码，或在电视浏览器输入局域网地址，接着在 Screen Mirroring: Browser Cast 里选择“屏幕镜像”，再启动 iOS 屏幕广播。几秒钟后 iPhone 画面就会出现在酒店电视上。'
+        },
+        {
+          title: '在大屏幕上看照片、视频和 App',
+          body: '可以直接在大屏幕上展示旅行照片、下载好的视频、地图或演示文稿。部分视频 App 会阻止屏幕录制，受保护的播放画面可能一片黑；自己的照片和视频则可以正常播放。'
+        },
+      ],
+      checklist: [
+        '在 iOS「设置」里允许 App 使用“本地网络”。',
+        '电视浏览器打不开 airplayx.local 时，改用 App 显示的数字 IP 地址。',
+        '投屏时让 iPhone 屏幕保持开启，锁定后 iOS 会暂停屏幕捕捉。',
+      ],
+      faqs: [
+        {
+          q: '酒店房间里需要 Apple TV 或 Chromecast 吗？',
+          a: '不需要。酒店电视自带的浏览器就是接收端，只要打开 App 显示的局域网地址即可，不需要额外硬件，也不必在电视上装 App。'
+        },
+        {
+          q: '酒店 Wi-Fi 就能用吗，还是需要开个人热点？',
+          a: '先试酒店 Wi-Fi。如果电视看不到 iPhone（酒店网络隔离设备时很常见），就把电视改连 iPhone 个人热点，并使用 App 显示的数字 IP 地址。'
+        },
+        {
+          q: '用热点投屏会耗用移动数据吗？',
+          a: '投屏画面直接在 iPhone 和电视之间的热点局域网传输，画面本身不会耗用移动数据。但电视自己在热点上从网络加载的内容会用数据，投屏时请先关掉电视上的视频 App。'
+        },
+      ],
+    },
   },
   es: {
     'mirror-iphone-to-pc-browser': {
@@ -2511,6 +2758,53 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
         {
           q: "¿Por qué la app pide el permiso de red local?",
           a: "iOS exige el permiso de red local para que la app pueda alojar la página web local y transmitir directamente a los navegadores de tu Wi-Fi."
+        },
+      ],
+    },
+    'mirror-iphone-to-hotel-tv-browser': {
+      badge: "Duplicación • TV del hotel",
+      shortTitle: "iPhone a la TV del hotel",
+      title: "Cómo duplicar el iPhone en el navegador de la TV del hotel sin Apple TV",
+      excerpt: "Abre el navegador integrado de la TV del hotel y conéctalo a Screen Mirroring: Browser Cast por el Wi-Fi de la habitación o el punto de acceso de tu iPhone. Sin Apple TV, sin cables y sin instalar ninguna app en la TV.",
+      steps: [
+        {
+          title: "Comprueba que la TV del hotel tenga un navegador web utilizable",
+          body: "La mayoría de las TV de hotel modernas (Samsung, LG, Sony, Android TV) incluyen un navegador web. Ábrelo y comprueba que puedes escribir una dirección web. Si la TV está bloqueada en el portal del hotel sin navegador, usa el navegador de tu portátil."
+        },
+        {
+          title: "Conecta el iPhone y la TV a la misma red",
+          body: "Conecta primero ambos dispositivos al Wi-Fi del hotel. Las redes de hotel suelen aislar los dispositivos entre sí, así que si la TV no puede llegar a tu teléfono, usa la dirección IP numérica que muestra la app en lugar de http://airplayx.local."
+        },
+        {
+          title: "Si el Wi-Fi del hotel bloquea la comunicación entre dispositivos, usa el punto de acceso personal de tu iPhone",
+          body: "Activa el punto de acceso personal en tu iPhone y conecta la TV a él. El teléfono y la TV compartirán una red local: abre en el navegador de la TV la dirección que muestra la app. La señal duplicada viaja directamente entre ambos dispositivos por esa red local."
+        },
+        {
+          title: "Abre la dirección en el navegador de la TV e inicia la duplicación de pantalla",
+          body: "Escanea el código QR o escribe la dirección local en el navegador de la TV, elige Duplicación de pantalla en Screen Mirroring: Browser Cast e inicia la difusión de pantalla de iOS. Tu pantalla aparecerá en la TV del hotel en segundos."
+        },
+        {
+          title: "Mira tus fotos, vídeos y apps en pantalla grande",
+          body: "Muestra las fotos del viaje, vídeos descargados, mapas o una presentación desde tu teléfono. Ten en cuenta que algunas apps de vídeo bloquean la captura de pantalla, por lo que la reproducción protegida puede verse en negro; tus propias fotos y vídeos se ven sin problema."
+        },
+      ],
+      checklist: [
+        "Permite el acceso a la red local para la app en Ajustes de iOS.",
+        "Si el navegador de la TV no puede resolver airplayx.local, usa la dirección IP numérica que muestra la app.",
+        "Mantén la pantalla del iPhone encendida: iOS pausa la captura de pantalla cuando el dispositivo se bloquea.",
+      ],
+      faqs: [
+        {
+          q: "¿Necesito un Apple TV o un Chromecast en la habitación del hotel?",
+          a: "No. El navegador integrado de la TV del hotel hace de receptor: basta con abrir la dirección local que muestra la app. No hace falta hardware adicional ni ninguna app de TV."
+        },
+        {
+          q: "¿Funciona con el Wi-Fi del hotel o necesito mi punto de acceso personal?",
+          a: "Prueba primero el Wi-Fi del hotel. Si la TV no ve tu iPhone —algo habitual cuando la red aísla los dispositivos—, cambia la TV a tu punto de acceso personal y usa la dirección IP numérica que muestra la app."
+        },
+        {
+          q: "¿Duplicar por punto de acceso consume mis datos móviles?",
+          a: "La pantalla duplicada viaja directamente entre tu iPhone y la TV por la red local del punto de acceso, así que la señal en sí no consume datos móviles. Eso sí, lo que la propia TV cargue de internet mientras está en tu punto de acceso sí consume datos, así que mantén cerradas sus apps de vídeo mientras duplicas."
         },
       ],
     },
@@ -2901,6 +3195,53 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
         },
       ],
     },
+    'mirror-iphone-to-hotel-tv-browser': {
+      badge: "Spiegeln • Hotel-TV",
+      shortTitle: "iPhone auf Hotel-TV",
+      title: "iPhone auf den Browser eines Hotelfernsehers spiegeln – ohne Apple TV",
+      excerpt: "Öffne einfach den integrierten Browser des Hotelfernsehers und verbinde ihn über das Zimmer-WLAN oder den persönlichen Hotspot deines iPhones mit Screen Mirroring: Browser Cast. Kein Apple TV, keine Kabel und keine zusätzliche App auf dem Fernseher nötig.",
+      steps: [
+        {
+          title: "Prüfen, ob der Hotelfernseher einen nutzbaren Webbrowser hat",
+          body: "Die meisten modernen Hotelfernseher (Samsung, LG, Sony, Android TV) haben einen integrierten Webbrowser. Öffne ihn und prüfe, ob du eine Webadresse eingeben kannst. Ist der Fernseher auf ein Hotelportal ohne Browser beschränkt, nutze stattdessen den Browser deines Laptops."
+        },
+        {
+          title: "iPhone und Fernseher mit demselben Netzwerk verbinden",
+          body: "Verbinde zuerst beide Geräte mit dem Hotel-WLAN. Hotelnetzwerke isolieren Geräte oft voneinander – falls der Fernseher dein Telefon nicht erreichen kann, nutze die numerische IP-Adresse aus der App statt http://airplayx.local."
+        },
+        {
+          title: "Wenn das Hotel-WLAN die Kommunikation zwischen Geräten blockiert, den persönlichen Hotspot des iPhones nutzen",
+          body: "Schalte den persönlichen Hotspot auf deinem iPhone ein und verbinde den Fernseher damit. Telefon und Fernseher teilen sich nun ein lokales Netzwerk: Öffne im Browser des Fernsehers die in der App angezeigte Adresse. Der gespiegelte Bildschirminhalt läuft direkt zwischen beiden Geräten über dieses lokale Netzwerk."
+        },
+        {
+          title: "Adresse im TV-Browser öffnen und Bildschirmspiegelung starten",
+          body: "Scanne den QR-Code oder tippe die lokale Adresse in den Browser des Fernsehers ein, wähle in Screen Mirroring: Browser Cast die Bildschirmspiegelung und starte die iOS-Bildschirmübertragung. Dein iPhone-Bildschirm erscheint innerhalb von Sekunden auf dem Hotelfernseher."
+        },
+        {
+          title: "Fotos, Videos und Apps auf dem großen Bildschirm ansehen",
+          body: "Zeige Reisefotos, heruntergeladene Videos, Karten oder eine Präsentation vom Telefon aus. Beachte, dass manche Video-Apps die Bildschirmaufnahme blockieren – geschützte Wiedergabe kann dann schwarz bleiben. Eigene Fotos und Videos laufen problemlos."
+        },
+      ],
+      checklist: [
+        "In den iOS-Einstellungen den Zugriff auf das lokale Netzwerk für die App erlauben.",
+        "Wenn der TV-Browser airplayx.local nicht auflösen kann, die numerische IP-Adresse aus der App verwenden.",
+        "Den iPhone-Bildschirm wach halten – iOS pausiert die Bildschirmaufnahme, wenn das Gerät gesperrt wird.",
+      ],
+      faqs: [
+        {
+          q: "Brauche ich einen Apple TV oder Chromecast im Hotelzimmer?",
+          a: "Nein. Der integrierte Browser des Hotelfernsehers ist der Empfänger – einfach die in der App angezeigte lokale Adresse öffnen. Keine zusätzliche Hardware und keine TV-App nötig."
+        },
+        {
+          q: "Funktioniert das Hotel-WLAN, oder brauche ich meinen persönlichen Hotspot?",
+          a: "Probiere zuerst das Hotel-WLAN. Wenn der Fernseher dein iPhone nicht sieht – üblich, wenn das Netzwerk Geräte isoliert –, wechsle den Fernseher auf den persönlichen Hotspot deines iPhones und nutze die numerische IP-Adresse aus der App."
+        },
+        {
+          q: "Verbraucht Spiegeln über den Hotspot meine mobilen Daten?",
+          a: "Der gespiegelte Bildschirm läuft direkt zwischen deinem iPhone und dem Fernseher über das lokale Hotspot-Netzwerk, die Übertragung selbst verbraucht also keine mobilen Daten. Was der Fernseher selbst aus dem Internet lädt, während er in deinem Hotspot hängt, verbraucht dagegen Daten – schließe also währenddessen die Video-Apps des Fernsehers."
+        },
+      ],
+    },
   },
   fr: {
     'mirror-iphone-to-pc-browser': {
@@ -3288,6 +3629,53 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
         },
       ],
     },
+    'mirror-iphone-to-hotel-tv-browser': {
+      badge: "Recopie • TV d’hôtel",
+      shortTitle: "iPhone vers la TV d’hôtel",
+      title: "Recopier l’écran de l’iPhone sur le navigateur d’une TV d’hôtel, sans Apple TV",
+      excerpt: "Ouvrez le navigateur intégré de la TV de l’hôtel et connectez-la à Screen Mirroring: Browser Cast via le Wi-Fi de la chambre ou le partage de connexion de votre iPhone. Ni Apple TV, ni câble, ni app à installer sur la TV.",
+      steps: [
+        {
+          title: "Vérifiez que la TV de l’hôtel possède un navigateur web utilisable",
+          body: "La plupart des TV d’hôtel modernes (Samsung, LG, Sony, Android TV) intègrent un navigateur web. Ouvrez-le et vérifiez que vous pouvez saisir une adresse web. Si la TV est verrouillée sur le portail de l’hôtel sans navigateur, utilisez plutôt le navigateur de votre ordinateur portable."
+        },
+        {
+          title: "Connectez votre iPhone et la TV au même réseau",
+          body: "Connectez d’abord les deux appareils au Wi-Fi de l’hôtel. Les réseaux d’hôtel isolent souvent les appareils entre eux : si la TV ne parvient pas à joindre votre téléphone, utilisez l’adresse IP numérique affichée dans l’app plutôt que http://airplayx.local."
+        },
+        {
+          title: "Si le Wi-Fi de l’hôtel bloque la communication entre appareils, utilisez le partage de connexion de votre iPhone",
+          body: "Activez le partage de connexion sur votre iPhone et connectez-y la TV. Le téléphone et la TV partagent alors un réseau local : ouvrez dans le navigateur de la TV l’adresse affichée dans l’app. L’écran recopié circule directement entre les deux appareils sur ce réseau local."
+        },
+        {
+          title: "Ouvrez l’adresse dans le navigateur de la TV et lancez la recopie d’écran",
+          body: "Scannez le QR code ou saisissez l’adresse locale dans le navigateur de la TV, choisissez Recopie d’écran dans Screen Mirroring: Browser Cast puis lancez la diffusion d’écran iOS. L’écran de votre iPhone apparaît sur la TV de l’hôtel en quelques secondes."
+        },
+        {
+          title: "Regardez vos photos, vidéos et apps sur grand écran",
+          body: "Affichez vos photos de voyage, vos vidéos téléchargées, des cartes ou une présentation depuis votre téléphone. Notez que certaines apps vidéo bloquent la capture d’écran : une lecture protégée peut donc apparaître en noir — vos propres photos et vidéos s’affichent normalement."
+        },
+      ],
+      checklist: [
+        "Autorisez l’accès au réseau local pour l’app dans les Réglages iOS.",
+        "Si le navigateur de la TV ne parvient pas à résoudre airplayx.local, utilisez l’adresse IP numérique affichée dans l’app.",
+        "Gardez l’écran de l’iPhone allumé : iOS met la capture d’écran en pause quand l’appareil se verrouille.",
+      ],
+      faqs: [
+        {
+          q: "Faut-il une Apple TV ou un Chromecast dans la chambre d’hôtel ?",
+          a: "Non. Le navigateur intégré de la TV de l’hôtel fait office de récepteur : il suffit d’ouvrir l’adresse locale affichée dans l’app. Aucun matériel supplémentaire ni aucune app TV n’est nécessaire."
+        },
+        {
+          q: "Le Wi-Fi de l’hôtel suffit-il, ou faut-il mon partage de connexion ?",
+          a: "Essayez d’abord le Wi-Fi de l’hôtel. Si la TV ne voit pas votre iPhone — fréquent quand le réseau isole les appareils —, basculez la TV sur le partage de connexion de votre iPhone et utilisez l’adresse IP numérique affichée dans l’app."
+        },
+        {
+          q: "La recopie via le partage de connexion consomme-t-elle mes données mobiles ?",
+          a: "L’écran recopié circule directement entre votre iPhone et la TV sur le réseau local du partage de connexion : la diffusion elle-même ne consomme donc pas de données mobiles. En revanche, ce que la TV charge elle-même depuis Internet pendant qu’elle est sur votre partage en consomme : fermez donc ses apps vidéo pendant la recopie."
+        },
+      ],
+    },
   },
   'pt-br': {
     'mirror-iphone-to-pc-browser': {
@@ -3672,6 +4060,53 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
         {
           q: "Por que o app pede a permissão de Rede Local?",
           a: "O iOS exige a permissão de Rede Local para que o app hospede a página web local e transmita direto para os navegadores da sua Wi-Fi."
+        },
+      ],
+    },
+    'mirror-iphone-to-hotel-tv-browser': {
+      badge: "Espelhamento • TV de hotel",
+      shortTitle: "iPhone para a TV do hotel",
+      title: "Como espelhar o iPhone no navegador da TV do hotel sem Apple TV",
+      excerpt: "Abra o navegador embutido da TV do hotel e conecte-o ao Screen Mirroring: Browser Cast pelo Wi-Fi do quarto ou pelo hotspot do iPhone. Sem Apple TV, sem cabos e sem instalar nada na TV.",
+      steps: [
+        {
+          title: "Confira se a TV do hotel tem um navegador utilizável",
+          body: "A maioria das TVs de hotel modernas (Samsung, LG, Sony, Android TV) tem um navegador embutido. Abra-o e veja se dá para digitar um endereço da web. Se a TV estiver travada no portal do hotel, sem navegador, use o navegador do seu notebook."
+        },
+        {
+          title: "Conecte o iPhone e a TV à mesma rede",
+          body: "Primeiro, conecte os dois aparelhos ao Wi-Fi do hotel. As redes de hotel costumam isolar os aparelhos uns dos outros, então se a TV não conseguir alcançar o seu telefone, use o endereço IP numérico mostrado no app em vez de http://airplayx.local."
+        },
+        {
+          title: "Se o Wi-Fi do hotel bloquear a comunicação entre aparelhos, use o hotspot pessoal do iPhone",
+          body: "Ative o hotspot pessoal no iPhone e conecte a TV a ele. O telefone e a TV passam a compartilhar uma rede local: abra no navegador da TV o endereço mostrado no app. A tela espelhada vai direto de um aparelho ao outro por essa rede local."
+        },
+        {
+          title: "Abra o endereço no navegador da TV e inicie o espelhamento de tela",
+          body: "Escaneie o QR Code ou digite o endereço local no navegador da TV, escolha Espelhamento de Tela no Screen Mirroring: Browser Cast e inicie a transmissão de tela do iOS. A tela do iPhone aparece na TV do hotel em segundos."
+        },
+        {
+          title: "Veja fotos, vídeos e apps na tela grande",
+          body: "Mostre as fotos da viagem, vídeos baixados, mapas ou uma apresentação direto do telefone. Alguns apps de vídeo bloqueiam a captura de tela, então uma reprodução protegida pode aparecer preta — suas próprias fotos e vídeos passam normalmente."
+        },
+      ],
+      checklist: [
+        "Permita o acesso à rede local para o app nos Ajustes do iOS.",
+        "Se o navegador da TV não resolver airplayx.local, use o endereço IP numérico mostrado no app.",
+        "Mantenha a tela do iPhone acesa: o iOS pausa a captura de tela quando o aparelho é bloqueado.",
+      ],
+      faqs: [
+        {
+          q: "Preciso de Apple TV ou Chromecast no quarto do hotel?",
+          a: "Não. O navegador embutido da TV do hotel é o receptor — basta abrir o endereço local mostrado no app. Não é preciso nenhum hardware extra nem app de TV."
+        },
+        {
+          q: "O Wi-Fi do hotel funciona, ou preciso do meu hotspot pessoal?",
+          a: "Teste primeiro o Wi-Fi do hotel. Se a TV não enxergar o iPhone — comum quando a rede isola os aparelhos —, mude a TV para o hotspot pessoal do iPhone e use o endereço IP numérico mostrado no app."
+        },
+        {
+          q: "Espelhar pelo hotspot consome meus dados móveis?",
+          a: "A tela espelhada vai direto do iPhone para a TV pela rede local do hotspot, então o espelhamento em si não usa dados móveis. Mas tudo o que a própria TV carregar da internet enquanto estiver no seu hotspot usa dados — por isso, feche os apps de vídeo da TV durante o espelhamento."
         },
       ],
     },
