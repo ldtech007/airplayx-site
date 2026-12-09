@@ -39,15 +39,16 @@ The site is available in 9 languages: English (https://airplayx.ldtiger.com/), J
 
 ## Guides
 
-- Mirror iPhone to Windows PC Browser Without Installing Software: https://airplayx.ldtiger.com/guides/mirror-iphone-to-pc-browser/
-- Mirror iPhone to Mac via Safari or Chrome Over Wi-Fi: https://airplayx.ldtiger.com/guides/mirror-iphone-to-mac-browser/
-- Cast iPhone to Any Smart TV Browser with airplayx.local: https://airplayx.ldtiger.com/guides/cast-iphone-to-smart-tv-browser/
-- Live Camera & Remote Shutter: Frame Portraits & Group Photos From a Compatible Browser: https://airplayx.ldtiger.com/guides/live-camera-stream-iphone-to-screen/
-- Cast Photos, Live Photos & Local Videos to a Compatible Browser: https://airplayx.ldtiger.com/guides/cast-local-videos-photos-iphone-tv/
-- Share PDFs, Documents & Presentations to a Browser for Meetings & Teaching: https://airplayx.ldtiger.com/guides/cast-pdf-files-presentations-to-browser/
-- Cast to Multiple Browsers at Once (Up to 3 Screens): https://airplayx.ldtiger.com/guides/multi-browser-casting-up-to-3-screens/
-- 30 Languages & Automatic System Language Detection: https://airplayx.ldtiger.com/guides/30-languages-auto-system-localization/
-- How to Reduce Lag & Stutter in Wireless Browser Mirroring: https://airplayx.ldtiger.com/guides/fix-iphone-screen-mirroring-lag/
-- How airplayx.local & Local Wi-Fi Discovery Work (Zero Cloud): https://airplayx.ldtiger.com/guides/same-wifi-bonjour-airplayx-local/
-- Browser Cast vs Traditional Receiver-App Casting: Which Is Easier?: https://airplayx.ldtiger.com/guides/browser-cast-vs-receiver-apps/
-- 100% Local Wi-Fi Screen Mirroring: Why Zero Cloud Relay Matters: https://airplayx.ldtiger.com/guides/private-local-wifi-screen-mirroring/
+- Mirror iPhone to PC Browser: No Software Needed: https://airplayx.ldtiger.com/guides/mirror-iphone-to-pc-browser/
+- Mirror iPhone to Mac via Safari or Chrome: https://airplayx.ldtiger.com/guides/mirror-iphone-to-mac-browser/
+- Cast iPhone to a Compatible Smart TV Browser: https://airplayx.ldtiger.com/guides/cast-iphone-to-smart-tv-browser/
+- Stream iPhone Live Camera to a Compatible Browser: https://airplayx.ldtiger.com/guides/live-camera-stream-iphone-to-screen/
+- Live Camera & Remote Shutter: Group Photos: https://airplayx.ldtiger.com/guides/remote-camera-shutter-group-photos/
+- Cast Photos & Videos to a Compatible Browser: https://airplayx.ldtiger.com/guides/cast-local-videos-photos-iphone-tv/
+- Share PDFs & Presentations to a Browser: https://airplayx.ldtiger.com/guides/cast-pdf-files-presentations-to-browser/
+- Cast to Multiple Browsers (Up to 3 Screens): https://airplayx.ldtiger.com/guides/multi-browser-casting-up-to-3-screens/
+- 30 Languages & Automatic System Detection: https://airplayx.ldtiger.com/guides/30-languages-auto-system-localization/
+- How to Reduce Lag & Stutter in Mirroring: https://airplayx.ldtiger.com/guides/fix-iphone-screen-mirroring-lag/
+- How airplayx.local & Local Discovery Work: https://airplayx.ldtiger.com/guides/same-wifi-bonjour-airplayx-local/
+- Mirror iPhone to a Hotel TV Browser: No Apple TV Needed: https://airplayx.ldtiger.com/guides/mirror-iphone-to-hotel-tv-browser/
+- Browser Cast & 100% Local Wi-Fi: Zero Cloud: https://airplayx.ldtiger.com/guides/private-local-wifi-screen-mirroring/
