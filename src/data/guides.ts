@@ -583,9 +583,9 @@ const EN_GUIDES: GuideItem[] = [
     category: 'mirroring',
     badge: 'Mirroring • Hotel TV',
     shortTitle: 'iPhone to Hotel TV',
-    title: 'Mirror iPhone to a Hotel TV Browser: No Apple TV Needed',
+    title: 'Mirror iPhone to Hotel TV Browser, No Apple TV',
     excerpt:
-      'Yes — open the hotel TV’s built-in browser and connect it to Screen Mirroring: Browser Cast over the room Wi-Fi or your iPhone hotspot. No Apple TV, no cables, and no extra app on the TV.',
+      'Open the hotel TV browser and connect to Screen Mirroring: Browser Cast over room Wi-Fi or your iPhone hotspot. No Apple TV, cables, or TV app needed.',
     readTime: '4 min read',
     specPill: 'Hotel TV Browser • Wi-Fi or Hotspot',
     specs: [
@@ -2764,8 +2764,8 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
     'mirror-iphone-to-hotel-tv-browser': {
       badge: "Duplicación • TV del hotel",
       shortTitle: "iPhone a la TV del hotel",
-      title: "Cómo duplicar el iPhone en el navegador de la TV del hotel sin Apple TV",
-      excerpt: "Abre el navegador integrado de la TV del hotel y conéctalo a Screen Mirroring: Browser Cast por el Wi-Fi de la habitación o el punto de acceso de tu iPhone. Sin Apple TV, sin cables y sin instalar ninguna app en la TV.",
+      title: "Duplica el iPhone en la TV del hotel sin Apple TV",
+      excerpt: "Abre el navegador de la TV del hotel y conéctalo a Screen Mirroring: Browser Cast por el Wi-Fi o el hotspot del iPhone. Sin Apple TV ni cables.",
       steps: [
         {
           title: "Comprueba que la TV del hotel tenga un navegador web utilizable",
@@ -3198,8 +3198,8 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
     'mirror-iphone-to-hotel-tv-browser': {
       badge: "Spiegeln • Hotel-TV",
       shortTitle: "iPhone auf Hotel-TV",
-      title: "iPhone auf den Browser eines Hotelfernsehers spiegeln – ohne Apple TV",
-      excerpt: "Öffne einfach den integrierten Browser des Hotelfernsehers und verbinde ihn über das Zimmer-WLAN oder den persönlichen Hotspot deines iPhones mit Screen Mirroring: Browser Cast. Kein Apple TV, keine Kabel und keine zusätzliche App auf dem Fernseher nötig.",
+      title: "iPhone auf Hotel-TV spiegeln, ohne Apple TV",
+      excerpt: "Öffne den Browser des Hotelfernsehers und verbinde ihn per Zimmer-WLAN oder iPhone-Hotspot mit Screen Mirroring: Browser Cast. Kein Apple TV, keine Kabel.",
       steps: [
         {
           title: "Prüfen, ob der Hotelfernseher einen nutzbaren Webbrowser hat",
@@ -3632,8 +3632,8 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
     'mirror-iphone-to-hotel-tv-browser': {
       badge: "Recopie • TV d’hôtel",
       shortTitle: "iPhone vers la TV d’hôtel",
-      title: "Recopier l’écran de l’iPhone sur le navigateur d’une TV d’hôtel, sans Apple TV",
-      excerpt: "Ouvrez le navigateur intégré de la TV de l’hôtel et connectez-la à Screen Mirroring: Browser Cast via le Wi-Fi de la chambre ou le partage de connexion de votre iPhone. Ni Apple TV, ni câble, ni app à installer sur la TV.",
+      title: "Recopier l’iPhone sur TV d’hôtel, sans Apple TV",
+      excerpt: "Ouvrez le navigateur de la TV d’hôtel et connectez-la à Screen Mirroring: Browser Cast via le Wi-Fi ou le partage iPhone. Ni Apple TV, ni câble.",
       steps: [
         {
           title: "Vérifiez que la TV de l’hôtel possède un navigateur web utilisable",
@@ -4066,8 +4066,8 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
     'mirror-iphone-to-hotel-tv-browser': {
       badge: "Espelhamento • TV de hotel",
       shortTitle: "iPhone para a TV do hotel",
-      title: "Como espelhar o iPhone no navegador da TV do hotel sem Apple TV",
-      excerpt: "Abra o navegador embutido da TV do hotel e conecte-o ao Screen Mirroring: Browser Cast pelo Wi-Fi do quarto ou pelo hotspot do iPhone. Sem Apple TV, sem cabos e sem instalar nada na TV.",
+      title: "Espelhe o iPhone na TV do hotel, sem Apple TV",
+      excerpt: "Abra o navegador da TV do hotel e conecte-o ao Screen Mirroring: Browser Cast pelo Wi-Fi do quarto ou hotspot do iPhone. Sem Apple TV nem cabos.",
       steps: [
         {
           title: "Confira se a TV do hotel tem um navegador utilizável",
