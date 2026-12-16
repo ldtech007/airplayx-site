@@ -56,6 +56,7 @@ export const GUIDE_SLUGS = [
   'same-wifi-bonjour-airplayx-local',
   'private-local-wifi-screen-mirroring',
   'mirror-iphone-to-hotel-tv-browser',
+  'mirror-iphone-to-chromebook-browser',
 ] as const;
 
 export type GuideSlug = (typeof GUIDE_SLUGS)[number];
@@ -636,6 +637,60 @@ const EN_GUIDES: GuideItem[] = [
       },
     ],
   },
+  {
+    slug: 'mirror-iphone-to-chromebook-browser',
+    category: 'mirroring',
+    badge: 'Mirroring • Chromebook',
+    shortTitle: 'iPhone to Chromebook',
+    title: 'Mirror iPhone to Chromebook: No AirPlay Receiver Needed',
+    excerpt:
+      'Yes — you can mirror an iPhone to a Chromebook without an Apple TV or any receiver app. Open Chrome on the Chromebook, go to the local address shown in Screen Mirroring: Browser Cast, and your iPhone screen appears in the browser over the same Wi-Fi.',
+    readTime: '3 min read',
+    specPill: 'Chrome on ChromeOS • Local Wi-Fi',
+    specs: [
+      { label: 'Receiver App', value: 'None (Chrome browser)' },
+      { label: 'Connection', value: 'Local Wi-Fi (IP / QR)' },
+      { label: 'Simultaneous', value: 'Up to 3 browsers' },
+      { label: 'Sender', value: 'iPhone / iPad, iOS 16+' },
+    ],
+    steps: [
+      {
+        title: 'Connect the iPhone and Chromebook to the same Wi-Fi',
+        body: 'Join both devices to the same local network. On school or office Wi-Fi, devices are sometimes isolated from each other — if the Chromebook cannot reach your phone, try a network you control, such as your iPhone Personal Hotspot with the Chromebook joined to it.',
+      },
+      {
+        title: 'Start Screen Mirroring in the app',
+        body: 'Open Screen Mirroring: Browser Cast on your iPhone or iPad and choose Screen Mirroring. The app shows a local web address and a QR code for the receiver.',
+      },
+      {
+        title: 'Open the local address in Chrome on the Chromebook',
+        body: 'Type the displayed address into Chrome on the Chromebook. If http://airplayx.local does not resolve, use the numeric IP address shown in the app instead. Nothing needs to be installed on the Chromebook.',
+      },
+      {
+        title: 'Start iOS Screen Broadcast and present',
+        body: 'Follow the in-app prompt to start iOS Screen Broadcast. Your iPhone screen appears in the Chrome tab within seconds — handy for showing a phone-only app, photos, or a live demo on a classroom Chromebook or a projector connected to it.',
+      },
+    ],
+    checklist: [
+      'Allow Local Network permission for the app in iOS Settings.',
+      'Keep the Chromebook plugged in and its screen awake during a long presentation.',
+      'Use the numeric IP address if the school network blocks .local names.',
+    ],
+    faqs: [
+      {
+        q: 'Can a Chromebook receive AirPlay from an iPhone?',
+        a: 'Chromebooks do not have a built-in AirPlay receiver, so the iPhone Screen Mirroring menu will not list one. The browser route avoids that: Chrome on the Chromebook opens the local address from Screen Mirroring: Browser Cast and acts as the receiver, with no extension or receiver app to install.',
+      },
+      {
+        q: 'Does this work on a school-managed Chromebook?',
+        a: 'It only needs Chrome and a shared local network, so there is nothing to install — useful when you cannot add apps. If the school Wi-Fi isolates devices from each other, the page will not load; joining the Chromebook to your iPhone Personal Hotspot puts both on one local network instead.',
+      },
+      {
+        q: 'Can students watch on their own Chromebooks at the same time?',
+        a: 'Up to 3 browsers can watch the same session at once, which suits a small group gathered around a few Chromebooks. For a whole class, mirror to one Chromebook connected to the classroom projector or display.',
+      },
+    ],
+  },
 ];
 
 const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, LocalizedGuideOverride>>>> = {
@@ -1069,6 +1124,49 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
         {
           q: "テザリングでミラーリングするとモバイルデータを使いますか？",
           a: "ミラーリングの映像はiPhoneとテレビの間のローカルネットワークを直接行き来するため、映像そのものはモバイルデータを使いません。ただしテザリング中にテレビ自体がインターネットから読み込むものはデータ通信を使うので、ミラーリング中はテレビ側の動画アプリなどは閉じておきましょう。"
+        },
+      ],
+    },
+    'mirror-iphone-to-chromebook-browser': {
+      badge: 'ミラーリング • Chromebook',
+      shortTitle: 'iPhoneからChromebookへ',
+      title: 'AirPlayレシーバー不要でiPhone画面をChromebookにミラーリングする方法',
+      excerpt: 'はい、Apple TVも受信アプリもなしでiPhoneをChromebookにミラーリングできます。ChromebookのChromeで「Screen Mirroring: Browser Cast」に表示されたローカルアドレスを開くだけで、同じWi-Fi経由でiPhoneの画面がブラウザに映ります。',
+      steps: [
+        {
+          title: 'iPhoneとChromebookを同じWi-Fiに接続する',
+          body: '両方の端末を同じローカルネットワークにつないでください。学校や職場のWi-Fiでは端末同士が分離されていることがあります。その場合は、iPhoneのインターネット共有にChromebookをつなぐなど、自分で管理できるネットワークを試してください。',
+        },
+        {
+          title: 'アプリでスクリーンミラーリングを開始する',
+          body: 'iPhoneまたはiPadで「Screen Mirroring: Browser Cast」を開き、「スクリーンミラーリング」を選ぶと、受信用のローカルアドレスとQRコードが表示されます。',
+        },
+        {
+          title: 'ChromebookのChromeでローカルアドレスを開く',
+          body: '表示されたアドレスをChromebookのChromeに入力してください。http://airplayx.local が解決できない場合は、アプリに表示された数字のIPアドレスを使ってください。Chromebook側にインストールするものはありません。',
+        },
+        {
+          title: '画面ブロードキャストを開始して発表する',
+          body: 'アプリ内の案内に従って画面ブロードキャストを開始すると、数秒でiPhoneの画面がChromeのタブに映ります。スマホ専用アプリや写真、実演を教室のChromebookや接続したプロジェクターで見せるのに便利です。',
+        },
+      ],
+      checklist: [
+        'iOSの設定でアプリの「ローカルネットワーク」許可をオンにする。',
+        '長い発表の間はChromebookを電源につなぎ、画面が消えないようにする。',
+        '学校のネットワークで「.local」が使えない場合は数字のIPアドレスを使う。',
+      ],
+      faqs: [
+        {
+          q: 'ChromebookはiPhoneのAirPlayを受信できますか？',
+          a: 'ChromebookにはAirPlayレシーバーが内蔵されていないため、iPhoneの画面ミラーリング一覧には表示されません。ブラウザ経由ならその問題を避けられます。ChromebookのChromeでアプリのローカルアドレスを開くだけで受信でき、拡張機能や受信アプリのインストールは不要です。',
+        },
+        {
+          q: '学校管理のChromebookでも使えますか？',
+          a: '必要なのはChromeと共通のローカルネットワークだけなので、インストールするものがありません。アプリを追加できない環境でも使えます。学校のWi-Fiが端末同士を分離している場合はページが開けないので、ChromebookをiPhoneのインターネット共有につないで同じローカルネットワークにしてください。',
+        },
+        {
+          q: '生徒がそれぞれのChromebookで同時に見ることはできますか？',
+          a: '同じセッションを最大3つのブラウザで同時に視聴できます。数台のChromebookを囲む少人数のグループ向きです。クラス全体に見せる場合は、教室のプロジェクターやディスプレイにつないだ1台のChromebookにミラーリングしてください。',
         },
       ],
     },
@@ -1506,6 +1604,49 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
         },
       ],
     },
+    'mirror-iphone-to-chromebook-browser': {
+      badge: '미러링 • Chromebook',
+      shortTitle: 'iPhone에서 Chromebook으로',
+      title: 'AirPlay 수신기 없이 iPhone 화면을 Chromebook에 미러링하는 방법',
+      excerpt: '네, Apple TV나 수신 앱 없이도 iPhone을 Chromebook에 미러링할 수 있습니다. Chromebook의 Chrome에서 Screen Mirroring: Browser Cast에 표시된 로컬 주소를 열면 같은 Wi-Fi를 통해 iPhone 화면이 브라우저에 나타납니다.',
+      steps: [
+        {
+          title: 'iPhone과 Chromebook을 같은 Wi-Fi에 연결하기',
+          body: '두 기기를 같은 로컬 네트워크에 연결하세요. 학교나 회사 Wi-Fi에서는 기기끼리 격리되어 있는 경우가 있습니다. Chromebook이 iPhone에 닿지 않으면 iPhone 개인용 핫스팟에 Chromebook을 연결하는 등 직접 관리할 수 있는 네트워크를 시도하세요.',
+        },
+        {
+          title: '앱에서 화면 미러링 시작하기',
+          body: 'iPhone 또는 iPad에서 Screen Mirroring: Browser Cast를 열고 화면 미러링을 선택하면 수신용 로컬 주소와 QR 코드가 표시됩니다.',
+        },
+        {
+          title: 'Chromebook의 Chrome에서 로컬 주소 열기',
+          body: '표시된 주소를 Chromebook의 Chrome에 입력하세요. http://airplayx.local 이 열리지 않으면 앱에 표시된 숫자 IP 주소를 사용하세요. Chromebook에 설치할 것은 없습니다.',
+        },
+        {
+          title: 'iOS 화면 방송을 시작하고 발표하기',
+          body: '앱 안내에 따라 iOS 화면 방송을 시작하면 몇 초 안에 iPhone 화면이 Chrome 탭에 나타납니다. 휴대폰 전용 앱이나 사진, 실시간 시연을 교실 Chromebook이나 연결된 프로젝터로 보여 주기에 좋습니다.',
+        },
+      ],
+      checklist: [
+        'iOS 설정에서 앱의 로컬 네트워크 권한을 허용하세요.',
+        '긴 발표 중에는 Chromebook을 전원에 연결하고 화면이 꺼지지 않게 하세요.',
+        '학교 네트워크에서 .local 주소가 막히면 숫자 IP 주소를 사용하세요.',
+      ],
+      faqs: [
+        {
+          q: 'Chromebook이 iPhone의 AirPlay를 받을 수 있나요?',
+          a: 'Chromebook에는 AirPlay 수신기가 내장되어 있지 않아 iPhone 화면 미러링 목록에 나타나지 않습니다. 브라우저 방식은 이 문제를 피할 수 있습니다. Chromebook의 Chrome에서 앱의 로컬 주소를 열면 수신기가 되며, 확장 프로그램이나 수신 앱을 설치할 필요가 없습니다.',
+        },
+        {
+          q: '학교에서 관리하는 Chromebook에서도 되나요?',
+          a: 'Chrome과 공유 로컬 네트워크만 필요하므로 설치할 것이 없습니다. 앱을 추가할 수 없는 환경에서도 쓸 수 있습니다. 학교 Wi-Fi가 기기를 격리하면 페이지가 열리지 않으니, 그럴 때는 Chromebook을 iPhone 개인용 핫스팟에 연결해 하나의 로컬 네트워크로 만드세요.',
+        },
+        {
+          q: '학생들이 각자의 Chromebook으로 동시에 볼 수 있나요?',
+          a: '같은 세션을 최대 3개의 브라우저에서 동시에 볼 수 있어 몇 대의 Chromebook을 둘러싼 소그룹에 맞습니다. 학급 전체에게 보여 줄 때는 교실 프로젝터나 디스플레이에 연결된 Chromebook 한 대로 미러링하세요.',
+        },
+      ],
+    },
   },
   'zh-tw': {
     'mirror-iphone-to-pc-browser': {
@@ -1937,6 +2078,49 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
         {
           q: '用熱點鏡像會耗用行動數據嗎？',
           a: '鏡像畫面直接在 iPhone 和電視之間的熱點區域網路傳輸，畫面本身不會耗用行動數據。但電視自己在熱點上從網路載入的內容會用數據，鏡像時請先關掉電視上的影音 App。'
+        },
+      ],
+    },
+    'mirror-iphone-to-chromebook-browser': {
+      badge: '螢幕鏡像 • Chromebook',
+      shortTitle: 'iPhone 到 Chromebook',
+      title: '不用 AirPlay 接收器，把 iPhone 畫面鏡像到 Chromebook',
+      excerpt: '可以，不需要 Apple TV，也不用裝接收 App。在 Chromebook 的 Chrome 打開 Screen Mirroring: Browser Cast 顯示的區域網路位址，iPhone 畫面就會透過同一個 Wi-Fi 出現在瀏覽器裡。',
+      steps: [
+        {
+          title: '把 iPhone 和 Chromebook 連上同一個 Wi-Fi',
+          body: '兩台裝置要連同一個區域網路。學校或公司 Wi-Fi 有時會把裝置互相隔離；如果 Chromebook 連不到你的手機，改用你能控制的網路，例如把 Chromebook 連到 iPhone 個人熱點。',
+        },
+        {
+          title: '在 App 裡開始螢幕鏡像',
+          body: '在 iPhone 或 iPad 打開 Screen Mirroring: Browser Cast，選擇螢幕鏡像，App 會顯示接收用的區域網路位址和 QR code。',
+        },
+        {
+          title: '在 Chromebook 的 Chrome 打開該位址',
+          body: '把顯示的位址輸入 Chromebook 的 Chrome。如果 http://airplayx.local 打不開，改用 App 顯示的數字 IP 位址。Chromebook 上不需要安裝任何東西。',
+        },
+        {
+          title: '開始 iOS 螢幕廣播並開始簡報',
+          body: '依 App 提示開始 iOS 螢幕廣播，幾秒內 iPhone 畫面就會出現在 Chrome 分頁。很適合在教室的 Chromebook，或接上投影機的 Chromebook 上展示手機專屬 App、照片或即時操作。',
+        },
+      ],
+      checklist: [
+        '在 iOS 設定允許 App 的「區域網路」權限。',
+        '長時間簡報時把 Chromebook 接上電源，並避免螢幕休眠。',
+        '學校網路擋住 .local 位址時，改用數字 IP 位址。',
+      ],
+      faqs: [
+        {
+          q: 'Chromebook 可以接收 iPhone 的 AirPlay 嗎？',
+          a: 'Chromebook 沒有內建 AirPlay 接收器，所以 iPhone 的螢幕鏡像清單裡不會出現它。走瀏覽器路線就避開這個問題：Chromebook 的 Chrome 打開 App 的區域網路位址就成為接收端，不用裝擴充功能或接收 App。',
+        },
+        {
+          q: '學校管理的 Chromebook 也能用嗎？',
+          a: '只需要 Chrome 和共用的區域網路，不用安裝任何東西，很適合不能加裝 App 的環境。如果學校 Wi-Fi 把裝置互相隔離，頁面會打不開；這時把 Chromebook 連到 iPhone 個人熱點，讓兩台裝置在同一個區域網路即可。',
+        },
+        {
+          q: '學生可以各自用 Chromebook 同時看嗎？',
+          a: '同一個工作階段最多可由 3 個瀏覽器同時觀看，適合圍著幾台 Chromebook 的小組。全班一起看時，建議鏡像到接著教室投影機或螢幕的那台 Chromebook。',
         },
       ],
     },
@@ -2374,6 +2558,49 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
         },
       ],
     },
+    'mirror-iphone-to-chromebook-browser': {
+      badge: '屏幕镜像 • Chromebook',
+      shortTitle: 'iPhone 到 Chromebook',
+      title: '不用 AirPlay 接收器，把 iPhone 画面投屏到 Chromebook',
+      excerpt: '可以，不需要 Apple TV，也不用装接收 App。在 Chromebook 的 Chrome 里打开 Screen Mirroring: Browser Cast 显示的局域网地址，iPhone 画面就会通过同一个 Wi-Fi 出现在浏览器里。',
+      steps: [
+        {
+          title: '把 iPhone 和 Chromebook 连上同一个 Wi-Fi',
+          body: '两台设备要连同一个局域网。学校或公司 Wi-Fi 有时会把设备互相隔离；如果 Chromebook 连不到你的手机，改用你能控制的网络，例如把 Chromebook 连到 iPhone 个人热点。',
+        },
+        {
+          title: '在 App 里开始屏幕镜像',
+          body: '在 iPhone 或 iPad 打开 Screen Mirroring: Browser Cast，选择屏幕镜像，App 会显示接收用的局域网地址和二维码。',
+        },
+        {
+          title: '在 Chromebook 的 Chrome 里打开该地址',
+          body: '把显示的地址输入 Chromebook 的 Chrome。如果 http://airplayx.local 打不开，改用 App 显示的数字 IP 地址。Chromebook 上不需要安装任何东西。',
+        },
+        {
+          title: '开始 iOS 屏幕广播并开始演示',
+          body: '按 App 提示开始 iOS 屏幕广播，几秒内 iPhone 画面就会出现在 Chrome 标签页。很适合在教室的 Chromebook，或接上投影仪的 Chromebook 上展示手机专属 App、照片或实时操作。',
+        },
+      ],
+      checklist: [
+        '在 iOS 设置里允许 App 的「本地网络」权限。',
+        '长时间演示时把 Chromebook 接上电源，并避免屏幕休眠。',
+        '学校网络挡住 .local 地址时，改用数字 IP 地址。',
+      ],
+      faqs: [
+        {
+          q: 'Chromebook 可以接收 iPhone 的 AirPlay 吗？',
+          a: 'Chromebook 没有内置 AirPlay 接收器，所以 iPhone 的屏幕镜像列表里不会出现它。走浏览器路线就避开这个问题：Chromebook 的 Chrome 打开 App 的局域网地址就成为接收端，不用装扩展程序或接收 App。',
+        },
+        {
+          q: '学校管理的 Chromebook 也能用吗？',
+          a: '只需要 Chrome 和共用的局域网，不用安装任何东西，很适合不能加装 App 的环境。如果学校 Wi-Fi 把设备互相隔离，页面会打不开；这时把 Chromebook 连到 iPhone 个人热点，让两台设备在同一个局域网即可。',
+        },
+        {
+          q: '学生可以各自用 Chromebook 同时看吗？',
+          a: '同一个会话最多可由 3 个浏览器同时观看，适合围着几台 Chromebook 的小组。全班一起看时，建议投屏到接着教室投影仪或大屏的那台 Chromebook。',
+        },
+      ],
+    },
   },
   es: {
     'mirror-iphone-to-pc-browser': {
@@ -2805,6 +3032,49 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
         {
           q: "¿Duplicar por punto de acceso consume mis datos móviles?",
           a: "La pantalla duplicada viaja directamente entre tu iPhone y la TV por la red local del punto de acceso, así que la señal en sí no consume datos móviles. Eso sí, lo que la propia TV cargue de internet mientras está en tu punto de acceso sí consume datos, así que mantén cerradas sus apps de vídeo mientras duplicas."
+        },
+      ],
+    },
+    'mirror-iphone-to-chromebook-browser': {
+      badge: "Duplicación • Chromebook",
+      shortTitle: "iPhone a Chromebook",
+      title: "Duplica tu iPhone en un Chromebook sin receptor AirPlay",
+      excerpt: "Sí: puedes duplicar un iPhone en un Chromebook sin Apple TV ni ninguna app receptora. Abre Chrome en el Chromebook, entra en la dirección local que muestra Screen Mirroring: Browser Cast y la pantalla del iPhone aparece en el navegador por la misma Wi-Fi.",
+      steps: [
+        {
+          title: "Conecta el iPhone y el Chromebook a la misma Wi-Fi",
+          body: "Une ambos dispositivos a la misma red local. En la Wi-Fi de un colegio u oficina, los dispositivos a veces están aislados entre sí: si el Chromebook no alcanza tu teléfono, prueba una red que controles, como el punto de acceso personal del iPhone con el Chromebook conectado a él.",
+        },
+        {
+          title: "Inicia la duplicación de pantalla en la app",
+          body: "Abre Screen Mirroring: Browser Cast en tu iPhone o iPad y elige Duplicación de pantalla. La app muestra una dirección web local y un código QR para el receptor.",
+        },
+        {
+          title: "Abre la dirección local en Chrome en el Chromebook",
+          body: "Escribe la dirección mostrada en Chrome en el Chromebook. Si http://airplayx.local no se resuelve, usa la dirección IP numérica que muestra la app. No hay que instalar nada en el Chromebook.",
+        },
+        {
+          title: "Inicia la transmisión de pantalla de iOS y presenta",
+          body: "Sigue el aviso de la app para iniciar la transmisión de pantalla de iOS. La pantalla del iPhone aparece en la pestaña de Chrome en segundos: ideal para mostrar una app solo móvil, fotos o una demo en directo en un Chromebook del aula o en el proyector conectado a él.",
+        },
+      ],
+      checklist: [
+        "Permite el acceso a la red local para la app en Ajustes de iOS.",
+        "Mantén el Chromebook enchufado y con la pantalla activa durante una presentación larga.",
+        "Usa la dirección IP numérica si la red del colegio bloquea los nombres .local.",
+      ],
+      faqs: [
+        {
+          q: "¿Puede un Chromebook recibir AirPlay de un iPhone?",
+          a: "Los Chromebook no tienen receptor AirPlay integrado, así que no aparecen en el menú de duplicación del iPhone. La vía del navegador lo evita: Chrome en el Chromebook abre la dirección local de Screen Mirroring: Browser Cast y actúa como receptor, sin instalar extensiones ni apps receptoras.",
+        },
+        {
+          q: "¿Funciona en un Chromebook gestionado por el colegio?",
+          a: "Solo necesita Chrome y una red local compartida, así que no hay nada que instalar: útil cuando no puedes añadir apps. Si la Wi-Fi del colegio aísla los dispositivos, la página no cargará; conectar el Chromebook al punto de acceso personal del iPhone pone ambos en una misma red local.",
+        },
+        {
+          q: "¿Pueden los alumnos verlo a la vez en sus propios Chromebook?",
+          a: "Hasta 3 navegadores pueden ver la misma sesión a la vez, lo que encaja con un grupo pequeño alrededor de unos pocos Chromebook. Para toda la clase, duplica a un Chromebook conectado al proyector o la pantalla del aula.",
         },
       ],
     },
@@ -3242,6 +3512,49 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
         },
       ],
     },
+    'mirror-iphone-to-chromebook-browser': {
+      badge: "Spiegeln • Chromebook",
+      shortTitle: "iPhone auf Chromebook",
+      title: "iPhone auf ein Chromebook spiegeln – ohne AirPlay-Empfänger",
+      excerpt: "Ja – du kannst ein iPhone ohne Apple TV und ohne Empfänger-App auf ein Chromebook spiegeln. Öffne Chrome auf dem Chromebook, rufe die in Screen Mirroring: Browser Cast angezeigte lokale Adresse auf, und der iPhone-Bildschirm erscheint über dasselbe WLAN im Browser.",
+      steps: [
+        {
+          title: "iPhone und Chromebook mit demselben WLAN verbinden",
+          body: "Verbinde beide Geräte mit demselben lokalen Netzwerk. Im Schul- oder Firmen-WLAN sind Geräte manchmal voneinander isoliert – erreicht das Chromebook dein Handy nicht, nimm ein Netzwerk, das du kontrollierst, etwa den persönlichen Hotspot des iPhones mit dem Chromebook darin.",
+        },
+        {
+          title: "Bildschirmspiegelung in der App starten",
+          body: "Öffne Screen Mirroring: Browser Cast auf deinem iPhone oder iPad und wähle Bildschirmspiegelung. Die App zeigt eine lokale Webadresse und einen QR-Code für den Empfänger.",
+        },
+        {
+          title: "Die lokale Adresse in Chrome auf dem Chromebook öffnen",
+          body: "Gib die angezeigte Adresse in Chrome auf dem Chromebook ein. Lässt sich http://airplayx.local nicht auflösen, nimm die in der App angezeigte numerische IP-Adresse. Auf dem Chromebook muss nichts installiert werden.",
+        },
+        {
+          title: "iOS-Bildschirmübertragung starten und präsentieren",
+          body: "Starte die iOS-Bildschirmübertragung über den Hinweis in der App. Der iPhone-Bildschirm erscheint innerhalb von Sekunden im Chrome-Tab – praktisch, um eine reine Handy-App, Fotos oder eine Live-Demo auf einem Chromebook im Klassenzimmer oder dem daran angeschlossenen Projektor zu zeigen.",
+        },
+      ],
+      checklist: [
+        "Erlaube der App in den iOS-Einstellungen den Zugriff auf das lokale Netzwerk.",
+        "Halte das Chromebook bei langen Präsentationen am Strom und den Bildschirm wach.",
+        "Nutze die numerische IP-Adresse, wenn das Schulnetz .local-Namen blockiert.",
+      ],
+      faqs: [
+        {
+          q: "Kann ein Chromebook AirPlay von einem iPhone empfangen?",
+          a: "Chromebooks haben keinen eingebauten AirPlay-Empfänger und tauchen deshalb im Spiegelungsmenü des iPhones nicht auf. Der Browser-Weg umgeht das: Chrome auf dem Chromebook öffnet die lokale Adresse von Screen Mirroring: Browser Cast und dient als Empfänger – ohne Erweiterung oder Empfänger-App.",
+        },
+        {
+          q: "Geht das auch auf einem von der Schule verwalteten Chromebook?",
+          a: "Es braucht nur Chrome und ein gemeinsames lokales Netzwerk, es ist also nichts zu installieren – hilfreich, wenn du keine Apps hinzufügen darfst. Isoliert das Schul-WLAN die Geräte voneinander, lädt die Seite nicht; dann bringt der persönliche Hotspot des iPhones beide in ein gemeinsames lokales Netzwerk.",
+        },
+        {
+          q: "Können Schülerinnen und Schüler gleichzeitig auf eigenen Chromebooks zusehen?",
+          a: "Bis zu 3 Browser können dieselbe Sitzung gleichzeitig sehen – das passt für eine kleine Gruppe um wenige Chromebooks. Für die ganze Klasse spiegelst du auf ein Chromebook, das am Projektor oder Display des Klassenzimmers hängt.",
+        },
+      ],
+    },
   },
   fr: {
     'mirror-iphone-to-pc-browser': {
@@ -3676,6 +3989,49 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
         },
       ],
     },
+    'mirror-iphone-to-chromebook-browser': {
+      badge: "Recopie d’écran • Chromebook",
+      shortTitle: "iPhone vers Chromebook",
+      title: "Recopier un iPhone sur un Chromebook sans récepteur AirPlay",
+      excerpt: "Oui — vous pouvez recopier un iPhone sur un Chromebook sans Apple TV ni app réceptrice. Ouvrez Chrome sur le Chromebook, allez à l’adresse locale affichée dans Screen Mirroring: Browser Cast, et l’écran de l’iPhone apparaît dans le navigateur via le même Wi-Fi.",
+      steps: [
+        {
+          title: "Connectez l’iPhone et le Chromebook au même Wi-Fi",
+          body: "Reliez les deux appareils au même réseau local. Sur le Wi-Fi d’une école ou d’un bureau, les appareils sont parfois isolés les uns des autres : si le Chromebook ne peut pas joindre votre téléphone, essayez un réseau que vous contrôlez, comme le partage de connexion de l’iPhone avec le Chromebook connecté dessus.",
+        },
+        {
+          title: "Lancez la recopie d’écran dans l’app",
+          body: "Ouvrez Screen Mirroring: Browser Cast sur votre iPhone ou iPad et choisissez Recopie d’écran. L’app affiche une adresse web locale et un code QR pour le récepteur.",
+        },
+        {
+          title: "Ouvrez l’adresse locale dans Chrome sur le Chromebook",
+          body: "Saisissez l’adresse affichée dans Chrome sur le Chromebook. Si http://airplayx.local ne se résout pas, utilisez l’adresse IP numérique affichée dans l’app. Rien à installer sur le Chromebook.",
+        },
+        {
+          title: "Lancez la diffusion d’écran iOS et présentez",
+          body: "Suivez l’invite dans l’app pour lancer la diffusion d’écran iOS. L’écran de l’iPhone apparaît en quelques secondes dans l’onglet Chrome — pratique pour montrer une app mobile, des photos ou une démo en direct sur un Chromebook de classe ou le projecteur qui y est branché.",
+        },
+      ],
+      checklist: [
+        "Autorisez l’accès au réseau local pour l’app dans les Réglages iOS.",
+        "Gardez le Chromebook branché et son écran actif pendant une longue présentation.",
+        "Utilisez l’adresse IP numérique si le réseau de l’école bloque les noms .local.",
+      ],
+      faqs: [
+        {
+          q: "Un Chromebook peut-il recevoir AirPlay depuis un iPhone ?",
+          a: "Les Chromebook n’ont pas de récepteur AirPlay intégré, ils n’apparaissent donc pas dans le menu de recopie de l’iPhone. Le navigateur contourne le problème : Chrome sur le Chromebook ouvre l’adresse locale de Screen Mirroring: Browser Cast et sert de récepteur, sans extension ni app réceptrice à installer.",
+        },
+        {
+          q: "Cela marche-t-il sur un Chromebook géré par l’école ?",
+          a: "Il ne faut que Chrome et un réseau local partagé, donc rien à installer — utile quand vous ne pouvez pas ajouter d’apps. Si le Wi-Fi de l’école isole les appareils, la page ne se chargera pas ; connecter le Chromebook au partage de connexion de l’iPhone met les deux sur un même réseau local.",
+        },
+        {
+          q: "Les élèves peuvent-ils regarder en même temps sur leurs Chromebook ?",
+          a: "Jusqu’à 3 navigateurs peuvent regarder la même session à la fois, ce qui convient à un petit groupe autour de quelques Chromebook. Pour toute la classe, recopiez vers un Chromebook branché au projecteur ou à l’écran de la salle.",
+        },
+      ],
+    },
   },
   'pt-br': {
     'mirror-iphone-to-pc-browser': {
@@ -4107,6 +4463,49 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
         {
           q: "Espelhar pelo hotspot consome meus dados móveis?",
           a: "A tela espelhada vai direto do iPhone para a TV pela rede local do hotspot, então o espelhamento em si não usa dados móveis. Mas tudo o que a própria TV carregar da internet enquanto estiver no seu hotspot usa dados — por isso, feche os apps de vídeo da TV durante o espelhamento."
+        },
+      ],
+    },
+    'mirror-iphone-to-chromebook-browser': {
+      badge: "Espelhamento • Chromebook",
+      shortTitle: "iPhone para Chromebook",
+      title: "Espelhe o iPhone no Chromebook sem receptor AirPlay",
+      excerpt: "Sim — dá para espelhar um iPhone num Chromebook sem Apple TV e sem nenhum app receptor. Abra o Chrome no Chromebook, acesse o endereço local mostrado no Screen Mirroring: Browser Cast e a tela do iPhone aparece no navegador pelo mesmo Wi-Fi.",
+      steps: [
+        {
+          title: "Conecte o iPhone e o Chromebook ao mesmo Wi-Fi",
+          body: "Coloque os dois aparelhos na mesma rede local. No Wi-Fi da escola ou do escritório, os aparelhos às vezes ficam isolados uns dos outros: se o Chromebook não alcançar seu telefone, tente uma rede que você controla, como o hotspot pessoal do iPhone com o Chromebook conectado nele.",
+        },
+        {
+          title: "Inicie o espelhamento de tela no app",
+          body: "Abra o Screen Mirroring: Browser Cast no iPhone ou iPad e escolha Espelhamento de Tela. O app mostra um endereço web local e um QR Code para o receptor.",
+        },
+        {
+          title: "Abra o endereço local no Chrome do Chromebook",
+          body: "Digite o endereço mostrado no Chrome do Chromebook. Se http://airplayx.local não resolver, use o endereço IP numérico mostrado no app. Não é preciso instalar nada no Chromebook.",
+        },
+        {
+          title: "Inicie a transmissão de tela do iOS e apresente",
+          body: "Siga o aviso no app para iniciar a transmissão de tela do iOS. A tela do iPhone aparece em segundos na aba do Chrome — ótimo para mostrar um app só de celular, fotos ou uma demonstração ao vivo num Chromebook da sala de aula ou no projetor conectado a ele.",
+        },
+      ],
+      checklist: [
+        "Permita o acesso à rede local para o app nos Ajustes do iOS.",
+        "Mantenha o Chromebook na tomada e com a tela ativa durante uma apresentação longa.",
+        "Use o endereço IP numérico se a rede da escola bloquear nomes .local.",
+      ],
+      faqs: [
+        {
+          q: "Um Chromebook consegue receber AirPlay de um iPhone?",
+          a: "Chromebooks não têm receptor AirPlay embutido, então não aparecem no menu de espelhamento do iPhone. O caminho pelo navegador evita isso: o Chrome do Chromebook abre o endereço local do Screen Mirroring: Browser Cast e funciona como receptor, sem instalar extensão nem app receptor.",
+        },
+        {
+          q: "Funciona num Chromebook gerenciado pela escola?",
+          a: "Só precisa do Chrome e de uma rede local compartilhada, então não há nada para instalar — útil quando você não pode adicionar apps. Se o Wi-Fi da escola isolar os aparelhos, a página não carrega; conectar o Chromebook ao hotspot pessoal do iPhone coloca os dois numa mesma rede local.",
+        },
+        {
+          q: "Os alunos podem assistir ao mesmo tempo nos próprios Chromebooks?",
+          a: "Até 3 navegadores podem assistir à mesma sessão ao mesmo tempo, o que combina com um grupo pequeno em volta de poucos Chromebooks. Para a turma toda, espelhe para um Chromebook conectado ao projetor ou à tela da sala.",
         },
       ],
     },
