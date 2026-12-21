@@ -642,9 +642,9 @@ const EN_GUIDES: GuideItem[] = [
     category: 'mirroring',
     badge: 'Mirroring • Chromebook',
     shortTitle: 'iPhone to Chromebook',
-    title: 'Mirror iPhone to Chromebook: No AirPlay Receiver Needed',
+    title: "Mirror iPhone to Chromebook Without a Receiver",
     excerpt:
-      'Yes — you can mirror an iPhone to a Chromebook without an Apple TV or any receiver app. Open Chrome on the Chromebook, go to the local address shown in Screen Mirroring: Browser Cast, and your iPhone screen appears in the browser over the same Wi-Fi.',
+      "Yes — mirror an iPhone to a Chromebook without an Apple TV or receiver app. Open Chrome, go to the local address in Screen Mirroring: Browser Cast, same Wi-Fi.",
     readTime: '3 min read',
     specPill: 'Chrome on ChromeOS • Local Wi-Fi',
     specs: [
@@ -3038,8 +3038,8 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
     'mirror-iphone-to-chromebook-browser': {
       badge: "Duplicación • Chromebook",
       shortTitle: "iPhone a Chromebook",
-      title: "Duplica tu iPhone en un Chromebook sin receptor AirPlay",
-      excerpt: "Sí: puedes duplicar un iPhone en un Chromebook sin Apple TV ni ninguna app receptora. Abre Chrome en el Chromebook, entra en la dirección local que muestra Screen Mirroring: Browser Cast y la pantalla del iPhone aparece en el navegador por la misma Wi-Fi.",
+      title: "Duplica tu iPhone en un Chromebook sin receptor",
+      excerpt: "Sí: duplica tu iPhone en un Chromebook sin Apple TV ni app receptora. Abre Chrome y entra en la dirección local de Screen Mirroring: Browser Cast.",
       steps: [
         {
           title: "Conecta el iPhone y el Chromebook a la misma Wi-Fi",
@@ -3515,8 +3515,8 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
     'mirror-iphone-to-chromebook-browser': {
       badge: "Spiegeln • Chromebook",
       shortTitle: "iPhone auf Chromebook",
-      title: "iPhone auf ein Chromebook spiegeln – ohne AirPlay-Empfänger",
-      excerpt: "Ja – du kannst ein iPhone ohne Apple TV und ohne Empfänger-App auf ein Chromebook spiegeln. Öffne Chrome auf dem Chromebook, rufe die in Screen Mirroring: Browser Cast angezeigte lokale Adresse auf, und der iPhone-Bildschirm erscheint über dasselbe WLAN im Browser.",
+      title: "iPhone aufs Chromebook spiegeln ohne Empfänger",
+      excerpt: "Ja – iPhone ohne Apple TV und ohne Empfänger-App aufs Chromebook spiegeln: Chrome öffnen, lokale Adresse aus Screen Mirroring: Browser Cast aufrufen, fertig.",
       steps: [
         {
           title: "iPhone und Chromebook mit demselben WLAN verbinden",
@@ -3992,8 +3992,8 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
     'mirror-iphone-to-chromebook-browser': {
       badge: "Recopie d’écran • Chromebook",
       shortTitle: "iPhone vers Chromebook",
-      title: "Recopier un iPhone sur un Chromebook sans récepteur AirPlay",
-      excerpt: "Oui — vous pouvez recopier un iPhone sur un Chromebook sans Apple TV ni app réceptrice. Ouvrez Chrome sur le Chromebook, allez à l’adresse locale affichée dans Screen Mirroring: Browser Cast, et l’écran de l’iPhone apparaît dans le navigateur via le même Wi-Fi.",
+      title: "iPhone sur Chromebook sans récepteur AirPlay",
+      excerpt: "Oui — recopiez votre iPhone sur un Chromebook sans Apple TV ni app réceptrice : ouvrez Chrome, allez à l'adresse locale de Screen Mirroring: Browser Cast.",
       steps: [
         {
           title: "Connectez l’iPhone et le Chromebook au même Wi-Fi",
@@ -4469,8 +4469,8 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
     'mirror-iphone-to-chromebook-browser': {
       badge: "Espelhamento • Chromebook",
       shortTitle: "iPhone para Chromebook",
-      title: "Espelhe o iPhone no Chromebook sem receptor AirPlay",
-      excerpt: "Sim — dá para espelhar um iPhone num Chromebook sem Apple TV e sem nenhum app receptor. Abra o Chrome no Chromebook, acesse o endereço local mostrado no Screen Mirroring: Browser Cast e a tela do iPhone aparece no navegador pelo mesmo Wi-Fi.",
+      title: "Espelhe o iPhone no Chromebook sem receptor",
+      excerpt: "Sim — espelhe um iPhone num Chromebook sem Apple TV e sem app receptor. Abra o Chrome e acesse o endereço local do Screen Mirroring: Browser Cast.",
       steps: [
         {
           title: "Conecte o iPhone e o Chromebook ao mesmo Wi-Fi",
