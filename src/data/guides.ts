@@ -57,6 +57,7 @@ export const GUIDE_SLUGS = [
   'private-local-wifi-screen-mirroring',
   'mirror-iphone-to-hotel-tv-browser',
   'mirror-iphone-to-chromebook-browser',
+  'mirror-iphone-to-projector',
 ] as const;
 
 export type GuideSlug = (typeof GUIDE_SLUGS)[number];
@@ -691,10 +692,107 @@ const EN_GUIDES: GuideItem[] = [
       },
     ],
   },
+  {
+    slug: 'mirror-iphone-to-projector',
+    category: 'mirroring',
+    badge: 'Mirroring • Projector',
+    shortTitle: 'iPhone to Projector',
+    title: 'Mirror iPhone to a Projector Without Apple TV',
+    excerpt:
+      'Mirror your iPhone to a classroom or meeting-room projector with no Apple TV: open the local address from Screen Mirroring: Browser Cast in a browser.',
+    readTime: '3 min read',
+    specPill: 'Projector + Browser • Local Wi-Fi',
+    specs: [
+      { label: 'Receiver App', value: 'None (web browser)' },
+      { label: 'Connection', value: 'Local Wi-Fi (IP / QR)' },
+      { label: 'Simultaneous', value: 'Up to 3 browsers' },
+      { label: 'Sender', value: 'iPhone / iPad, iOS 16+' },
+    ],
+    steps: [
+      {
+        title: 'Give the projector a browser',
+        body: 'Most projectors have no browser of their own, so connect a laptop to the projector by HDMI and use Chrome, Edge, or Safari on that laptop as the receiver. A smart projector with a built-in browser can open the address directly.',
+      },
+      {
+        title: 'Put the iPhone and receiver on the same Wi-Fi',
+        body: 'Join the iPhone and the laptop (or smart projector) to the same local network. If classroom or office Wi-Fi isolates devices from each other, join the laptop to your iPhone Personal Hotspot instead.',
+      },
+      {
+        title: 'Start Screen Mirroring in the app',
+        body: 'Open Screen Mirroring: Browser Cast on your iPhone or iPad and choose Screen Mirroring. The app shows a local web address and a QR code for the receiver.',
+      },
+      {
+        title: 'Open the address, broadcast, and go full screen',
+        body: 'Type the displayed address into the browser on the laptop. If http://airplayx.local does not resolve, use the numeric IP address shown in the app. Then start iOS Screen Broadcast from the in-app prompt and put the browser in full screen so only your iPhone screen fills the projector.',
+      },
+    ],
+    checklist: [
+      'Allow Local Network permission for the app in iOS Settings.',
+      'Test the HDMI input and browser full screen before your class or meeting starts.',
+      'Turn on Do Not Disturb so notifications do not appear on the big screen.',
+    ],
+    faqs: [
+      {
+        q: 'My projector has no browser or Wi-Fi. Can I still mirror?',
+        a: 'Yes, as long as a laptop connected to the projector by HDMI can open a browser. The laptop receives your iPhone screen over local Wi-Fi and the projector simply displays the laptop screen, so the projector itself needs no wireless features.',
+      },
+      {
+        q: 'What if there is no usable Wi-Fi in the room?',
+        a: 'Turn on Personal Hotspot on the iPhone and join the laptop to it. That puts both devices on one local network you control, which is also the usual fix when school or office Wi-Fi isolates devices from each other.',
+      },
+      {
+        q: 'Will the picture lag behind my voice?',
+        a: 'Mirroring over Wi-Fi always adds some delay, so it suits slides, photos, demos, and walkthroughs better than fast games. A strong 5 GHz network, the receiver close to the router, and fewer busy apps on the iPhone all help keep it smooth.',
+      },
+    ],
+  },
 ];
 
 const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, LocalizedGuideOverride>>>> = {
   ja: {
+    'mirror-iphone-to-projector': {
+      badge: "ミラーリング • プロジェクター",
+      shortTitle: "iPhoneからプロジェクターへ",
+      title: "Apple TVなしでiPhone画面をプロジェクターに映す方法",
+      excerpt: "Apple TVなしで教室や会議室のプロジェクターにiPhoneを映せます。Screen Mirroring: Browser Castのローカルアドレスをブラウザで開くだけです。",
+      steps: [
+        {
+          title: "プロジェクターにブラウザを用意する",
+          body: "多くのプロジェクターにはブラウザがないので、ノートPCをHDMIでつなぎ、ChromeやEdge、Safariを受信側にします。ブラウザ内蔵のスマートプロジェクターなら直接開けます。"
+        },
+        {
+          title: "iPhoneと受信側を同じWi-Fiにつなぐ",
+          body: "iPhoneとノートPC（またはスマートプロジェクター）を同じネットワークにつなぎます。教室や会社のWi-Fiで端末同士が分離されている場合は、ノートPCをiPhoneのインターネット共有につなぎましょう。"
+        },
+        {
+          title: "アプリでスクリーンミラーリングを開始する",
+          body: "iPhoneまたはiPadでScreen Mirroring: Browser Castを開き、スクリーンミラーリングを選ぶと、ローカルアドレスとQRコードが表示されます。"
+        },
+        {
+          title: "アドレスを開いて全画面表示する",
+          body: "表示されたアドレスをノートPCのブラウザに入力します。http://airplayx.local が開けないときは数字のIPアドレスを使ってください。アプリの案内で画面ブロードキャストを開始し、ブラウザを全画面にすればiPhone画面だけが映ります。"
+        },
+      ],
+      checklist: [
+        "iOSの設定でアプリのローカルネットワーク許可をオンにする。",
+        "授業や会議の前にHDMI入力とブラウザの全画面表示を試しておく。",
+        "通知が大画面に出ないよう、おやすみモードをオンにする。",
+      ],
+      faqs: [
+        {
+          q: "ブラウザもWi-Fiもないプロジェクターでも映せますか？",
+          a: "はい。HDMIでつないだノートPCでブラウザが開ければ大丈夫です。ノートPCがローカルWi-FiでiPhone画面を受け取り、プロジェクターはその画面を表示するだけなので、無線機能は不要です。"
+        },
+        {
+          q: "部屋に使えるWi-Fiがない場合は？",
+          a: "iPhoneのインターネット共有をオンにしてノートPCをつなぎましょう。自分で管理できる同じネットワークになり、学校や会社のWi-Fiで端末が分離される場合の対処にもなります。"
+        },
+        {
+          q: "映像は声より遅れますか？",
+          a: "Wi-Fiミラーリングには多少の遅延があるため、速いゲームよりスライド、写真、デモ、操作説明に向いています。5GHzの安定したネットワークと、ルーターに近い受信側が滑らかさの助けになります。"
+        },
+      ],
+    },
     'mirror-iphone-to-pc-browser': {
       badge: 'ミラーリング • Windows PC',
       shortTitle: 'iPhoneからPCブラウザへ',
@@ -1172,6 +1270,49 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
     },
   },
   ko: {
+    'mirror-iphone-to-projector': {
+      badge: "미러링 • 프로젝터",
+      shortTitle: "iPhone에서 프로젝터로",
+      title: "Apple TV 없이 iPhone 화면을 프로젝터에 띄우는 법",
+      excerpt: "Apple TV 없이 교실이나 회의실 프로젝터에 iPhone을 띄울 수 있습니다. Screen Mirroring: Browser Cast의 로컬 주소를 브라우저에서 여세요.",
+      steps: [
+        {
+          title: "프로젝터에 브라우저 준비하기",
+          body: "대부분의 프로젝터에는 브라우저가 없으므로 노트북을 HDMI로 연결하고 Chrome, Edge, Safari를 수신기로 쓰세요. 브라우저가 내장된 스마트 프로젝터는 주소를 바로 열 수 있습니다."
+        },
+        {
+          title: "iPhone과 수신기를 같은 Wi-Fi에 연결하기",
+          body: "iPhone과 노트북(또는 스마트 프로젝터)을 같은 로컬 네트워크에 연결하세요. 교실이나 사무실 Wi-Fi가 기기끼리 격리한다면 노트북을 iPhone 개인용 핫스팟에 연결하세요."
+        },
+        {
+          title: "앱에서 화면 미러링 시작하기",
+          body: "iPhone 또는 iPad에서 Screen Mirroring: Browser Cast를 열고 화면 미러링을 선택하면 로컬 주소와 QR 코드가 표시됩니다."
+        },
+        {
+          title: "주소를 열고 전체 화면으로 방송하기",
+          body: "표시된 주소를 노트북 브라우저에 입력하세요. http://airplayx.local 이 열리지 않으면 앱에 표시된 숫자 IP 주소를 쓰세요. 앱 안내에 따라 iOS 화면 방송을 시작하고 브라우저를 전체 화면으로 하면 iPhone 화면만 프로젝터에 나옵니다."
+        },
+      ],
+      checklist: [
+        "iOS 설정에서 앱의 로컬 네트워크 권한을 허용하세요.",
+        "수업이나 회의 전에 HDMI 입력과 브라우저 전체 화면을 테스트하세요.",
+        "알림이 큰 화면에 뜨지 않도록 방해금지 모드를 켜세요.",
+      ],
+      faqs: [
+        {
+          q: "브라우저도 Wi-Fi도 없는 프로젝터도 되나요?",
+          a: "네. HDMI로 연결한 노트북에서 브라우저를 열 수 있으면 됩니다. 노트북이 로컬 Wi-Fi로 iPhone 화면을 받고 프로젝터는 그 화면을 표시만 하므로 프로젝터 자체의 무선 기능은 필요 없습니다."
+        },
+        {
+          q: "방에 쓸 만한 Wi-Fi가 없으면요?",
+          a: "iPhone 개인용 핫스팟을 켜고 노트북을 연결하세요. 직접 관리하는 하나의 로컬 네트워크가 되며, 학교나 사무실 Wi-Fi가 기기를 격리할 때의 해결책도 됩니다."
+        },
+        {
+          q: "화면이 목소리보다 늦게 나오나요?",
+          a: "Wi-Fi 미러링은 어느 정도 지연이 있어 빠른 게임보다 슬라이드, 사진, 데모, 사용법 설명에 잘 맞습니다. 안정적인 5GHz 네트워크와 공유기에 가까운 수신기가 부드러움에 도움이 됩니다."
+        },
+      ],
+    },
     'mirror-iphone-to-pc-browser': {
       badge: '미러링 • Windows PC',
       shortTitle: 'iPhone → PC 브라우저',
@@ -1649,6 +1790,49 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
     },
   },
   'zh-tw': {
+    'mirror-iphone-to-projector': {
+      badge: "鏡像 • 投影機",
+      shortTitle: "iPhone 投到投影機",
+      title: "不用 Apple TV，把 iPhone 畫面投到投影機",
+      excerpt: "不用 Apple TV 也能把 iPhone 投到教室或會議室投影機：在瀏覽器開啟 Screen Mirroring: Browser Cast 顯示的本機位址即可。",
+      steps: [
+        {
+          title: "先讓投影機有瀏覽器可用",
+          body: "多數投影機沒有瀏覽器，把筆電用 HDMI 接上投影機，用筆電上的 Chrome、Edge 或 Safari 當接收端。內建瀏覽器的智慧投影機可直接開啟位址。"
+        },
+        {
+          title: "iPhone 與接收端連同一個 Wi-Fi",
+          body: "讓 iPhone 與筆電（或智慧投影機）連上同一個本機網路。若教室或辦公室 Wi-Fi 會隔離裝置，改把筆電連到 iPhone 個人熱點。"
+        },
+        {
+          title: "在 App 開始螢幕鏡像",
+          body: "在 iPhone 或 iPad 開啟 Screen Mirroring: Browser Cast，選螢幕鏡像，App 會顯示本機網址與 QR Code。"
+        },
+        {
+          title: "開啟位址、開始廣播並全螢幕",
+          body: "把顯示的位址輸入筆電瀏覽器。若 http://airplayx.local 打不開，改用 App 顯示的數字 IP。依 App 提示開始 iOS 螢幕廣播，再把瀏覽器全螢幕，投影機就只顯示 iPhone 畫面。"
+        },
+      ],
+      checklist: [
+        "在 iOS 設定允許 App 使用本機網路。",
+        "上課或開會前先測試 HDMI 輸入與瀏覽器全螢幕。",
+        "開啟勿擾模式，避免通知出現在大畫面上。",
+      ],
+      faqs: [
+        {
+          q: "投影機沒有瀏覽器也沒有 Wi-Fi，可以嗎？",
+          a: "可以，只要用 HDMI 接上的筆電能開瀏覽器。筆電透過本機 Wi-Fi 接收 iPhone 畫面，投影機只負責顯示筆電畫面，本身不需要無線功能。"
+        },
+        {
+          q: "教室裡沒有可用的 Wi-Fi 怎麼辦？",
+          a: "開啟 iPhone 個人熱點，讓筆電連上去。兩個裝置就在同一個你能掌控的本機網路，這也是學校或公司 Wi-Fi 隔離裝置時的常見解法。"
+        },
+        {
+          q: "畫面會比聲音慢嗎？",
+          a: "Wi-Fi 鏡像多少有延遲，較適合簡報、照片、示範與操作說明，不適合快節奏遊戲。穩定的 5 GHz 網路、接收端靠近路由器，都能讓畫面更順。"
+        },
+      ],
+    },
     'mirror-iphone-to-pc-browser': {
       badge: '螢幕鏡像 • Windows PC',
       shortTitle: 'iPhone 投屏到電腦瀏覽器',
@@ -2126,6 +2310,49 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
     },
   },
   'zh-cn': {
+    'mirror-iphone-to-projector': {
+      badge: "投屏 • 投影仪",
+      shortTitle: "iPhone 投到投影仪",
+      title: "不用 Apple TV，把 iPhone 画面投到投影仪",
+      excerpt: "不用 Apple TV 也能把 iPhone 投到教室或会议室投影仪：在浏览器打开 Screen Mirroring: Browser Cast 显示的本地地址即可。",
+      steps: [
+        {
+          title: "先让投影仪有浏览器可用",
+          body: "多数投影仪没有浏览器，把笔记本用 HDMI 接上投影仪，用笔记本上的 Chrome、Edge 或 Safari 当接收端。内置浏览器的智能投影仪可直接打开地址。"
+        },
+        {
+          title: "iPhone 与接收端连同一个 Wi-Fi",
+          body: "让 iPhone 与笔记本（或智能投影仪）连上同一个本地网络。若教室或办公室 Wi-Fi 会隔离设备，改把笔记本连到 iPhone 个人热点。"
+        },
+        {
+          title: "在 App 开始屏幕镜像",
+          body: "在 iPhone 或 iPad 打开 Screen Mirroring: Browser Cast，选屏幕镜像，App 会显示本地网址与二维码。"
+        },
+        {
+          title: "打开地址、开始广播并全屏",
+          body: "把显示的地址输入笔记本浏览器。若 http://airplayx.local 打不开，改用 App 显示的数字 IP。按 App 提示开始 iOS 屏幕广播，再把浏览器全屏，投影仪就只显示 iPhone 画面。"
+        },
+      ],
+      checklist: [
+        "在 iOS 设置中允许 App 使用本地网络。",
+        "上课或开会前先测试 HDMI 输入与浏览器全屏。",
+        "开启勿扰模式，避免通知出现在大画面上。",
+      ],
+      faqs: [
+        {
+          q: "投影仪没有浏览器也没有 Wi-Fi，可以吗？",
+          a: "可以，只要用 HDMI 接上的笔记本能开浏览器。笔记本通过本地 Wi-Fi 接收 iPhone 画面，投影仪只负责显示笔记本画面，本身不需要无线功能。"
+        },
+        {
+          q: "教室里没有可用的 Wi-Fi 怎么办？",
+          a: "开启 iPhone 个人热点，让笔记本连上去。两个设备就在同一个你能掌控的本地网络，这也是学校或公司 Wi-Fi 隔离设备时的常见解法。"
+        },
+        {
+          q: "画面会比声音慢吗？",
+          a: "Wi-Fi 投屏多少有延迟，更适合幻灯片、照片、演示与操作讲解，不适合快节奏游戏。稳定的 5 GHz 网络、接收端靠近路由器，都能让画面更顺。"
+        },
+      ],
+    },
     'mirror-iphone-to-pc-browser': {
       badge: '屏幕镜像 • Windows 电脑',
       shortTitle: 'iPhone 投屏到 PC 浏览器',
@@ -2603,6 +2830,49 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
     },
   },
   es: {
+    'mirror-iphone-to-projector': {
+      badge: "Duplicación • Proyector",
+      shortTitle: "iPhone al proyector",
+      title: "Duplica tu iPhone en un proyector sin Apple TV",
+      excerpt: "Duplica tu iPhone en el proyector del aula o la sala de reuniones sin Apple TV: abre en un navegador la dirección local de Screen Mirroring: Browser Cast.",
+      steps: [
+        {
+          title: "Dale un navegador al proyector",
+          body: "La mayoría de los proyectores no tienen navegador: conecta un portátil por HDMI y usa Chrome, Edge o Safari como receptor. Un proyector inteligente con navegador puede abrir la dirección directamente."
+        },
+        {
+          title: "Pon el iPhone y el receptor en la misma Wi-Fi",
+          body: "Conecta el iPhone y el portátil (o el proyector inteligente) a la misma red local. Si la Wi-Fi del aula u oficina aísla los dispositivos, conecta el portátil al punto de acceso personal del iPhone."
+        },
+        {
+          title: "Inicia la duplicación en la app",
+          body: "Abre Screen Mirroring: Browser Cast en tu iPhone o iPad y elige Duplicación de pantalla. La app muestra una dirección web local y un código QR."
+        },
+        {
+          title: "Abre la dirección, emite y pon pantalla completa",
+          body: "Escribe la dirección en el navegador del portátil. Si http://airplayx.local no se resuelve, usa la IP numérica de la app. Inicia la emisión de pantalla de iOS desde el aviso y pon el navegador a pantalla completa."
+        },
+      ],
+      checklist: [
+        "Permite el acceso a la red local para la app en Ajustes de iOS.",
+        "Prueba la entrada HDMI y la pantalla completa antes de la clase o reunión.",
+        "Activa No molestar para que las notificaciones no salgan en grande.",
+      ],
+      faqs: [
+        {
+          q: "Mi proyector no tiene navegador ni Wi-Fi. ¿Puedo duplicar?",
+          a: "Sí, si un portátil conectado por HDMI puede abrir un navegador. El portátil recibe la pantalla del iPhone por la Wi-Fi local y el proyector solo muestra la pantalla del portátil, sin necesitar funciones inalámbricas."
+        },
+        {
+          q: "¿Y si no hay una Wi-Fi útil en la sala?",
+          a: "Activa el punto de acceso personal del iPhone y conecta el portátil. Ambos quedan en una red local que controlas, que también es la solución habitual cuando la Wi-Fi de la escuela u oficina aísla dispositivos."
+        },
+        {
+          q: "¿La imagen irá por detrás de mi voz?",
+          a: "Duplicar por Wi-Fi siempre añade algo de retraso, así que encaja mejor con diapositivas, fotos y demostraciones que con juegos rápidos. Una red 5 GHz estable y el receptor cerca del router ayudan a que vaya fluido."
+        },
+      ],
+    },
     'mirror-iphone-to-pc-browser': {
       badge: "Duplicación • Windows PC",
       shortTitle: "iPhone al navegador del PC",
@@ -3080,6 +3350,49 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
     },
   },
   de: {
+    'mirror-iphone-to-projector': {
+      badge: "Spiegeln • Projektor",
+      shortTitle: "iPhone auf Projektor",
+      title: "iPhone auf Projektor spiegeln ohne Apple TV",
+      excerpt: "iPhone ohne Apple TV auf den Projektor im Klassenzimmer oder Meetingraum spiegeln: lokale Adresse aus Screen Mirroring: Browser Cast im Browser öffnen.",
+      steps: [
+        {
+          title: "Dem Projektor einen Browser geben",
+          body: "Die meisten Projektoren haben keinen Browser: Schließe einen Laptop per HDMI an und nutze Chrome, Edge oder Safari als Empfänger. Ein smarter Projektor mit Browser kann die Adresse direkt öffnen."
+        },
+        {
+          title: "iPhone und Empfänger ins gleiche WLAN",
+          body: "Verbinde iPhone und Laptop (oder smarten Projektor) mit demselben lokalen Netzwerk. Isoliert das Schul- oder Büro-WLAN die Geräte, verbinde den Laptop stattdessen mit dem persönlichen Hotspot des iPhones."
+        },
+        {
+          title: "Bildschirmspiegelung in der App starten",
+          body: "Öffne Screen Mirroring: Browser Cast auf iPhone oder iPad und wähle Bildschirmspiegelung. Die App zeigt eine lokale Webadresse und einen QR-Code."
+        },
+        {
+          title: "Adresse öffnen, übertragen, Vollbild",
+          body: "Tippe die Adresse in den Browser auf dem Laptop. Löst http://airplayx.local nicht auf, nutze die numerische IP aus der App. Starte dann die iOS-Bildschirmübertragung und stelle den Browser auf Vollbild."
+        },
+      ],
+      checklist: [
+        "Lokales Netzwerk für die App in den iOS-Einstellungen erlauben.",
+        "HDMI-Eingang und Browser-Vollbild vor Unterricht oder Meeting testen.",
+        "Nicht stören einschalten, damit keine Mitteilungen groß erscheinen.",
+      ],
+      faqs: [
+        {
+          q: "Mein Projektor hat weder Browser noch WLAN. Geht das?",
+          a: "Ja, solange ein per HDMI angeschlossener Laptop einen Browser öffnen kann. Der Laptop empfängt den iPhone-Bildschirm über das lokale WLAN, der Projektor zeigt nur den Laptop-Bildschirm und braucht selbst kein WLAN."
+        },
+        {
+          q: "Was, wenn es im Raum kein nutzbares WLAN gibt?",
+          a: "Schalte den persönlichen Hotspot des iPhones ein und verbinde den Laptop damit. So sind beide in einem lokalen Netzwerk, das du kontrollierst — auch die übliche Lösung, wenn Schul- oder Büro-WLAN Geräte isoliert."
+        },
+        {
+          q: "Hinkt das Bild meiner Stimme hinterher?",
+          a: "Spiegeln über WLAN hat immer etwas Verzögerung und passt daher besser zu Folien, Fotos und Demos als zu schnellen Spielen. Ein stabiles 5-GHz-Netz und ein Empfänger nahe am Router helfen für ein flüssiges Bild."
+        },
+      ],
+    },
     'mirror-iphone-to-pc-browser': {
       badge: "Spiegeln • Windows-PC",
       shortTitle: "iPhone in den PC-Browser",
@@ -3557,6 +3870,49 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
     },
   },
   fr: {
+    'mirror-iphone-to-projector': {
+      badge: "Recopie • Projecteur",
+      shortTitle: "iPhone sur projecteur",
+      title: "Recopier un iPhone sur un projecteur sans Apple TV",
+      excerpt: "Recopiez votre iPhone sur le projecteur de la classe ou de la réunion sans Apple TV : ouvrez l'adresse locale de Screen Mirroring: Browser Cast.",
+      steps: [
+        {
+          title: "Donner un navigateur au projecteur",
+          body: "La plupart des projecteurs n'ont pas de navigateur : branchez un ordinateur portable en HDMI et utilisez Chrome, Edge ou Safari comme récepteur. Un projecteur intelligent avec navigateur peut ouvrir l'adresse directement."
+        },
+        {
+          title: "Mettre l'iPhone et le récepteur sur le même Wi-Fi",
+          body: "Connectez l'iPhone et l'ordinateur (ou le projecteur intelligent) au même réseau local. Si le Wi-Fi de la classe ou du bureau isole les appareils, connectez l'ordinateur au partage de connexion de l'iPhone."
+        },
+        {
+          title: "Lancer la recopie dans l'app",
+          body: "Ouvrez Screen Mirroring: Browser Cast sur votre iPhone ou iPad et choisissez Recopie d'écran. L'app affiche une adresse web locale et un code QR."
+        },
+        {
+          title: "Ouvrir l'adresse, diffuser, plein écran",
+          body: "Saisissez l'adresse dans le navigateur de l'ordinateur. Si http://airplayx.local ne se résout pas, utilisez l'adresse IP numérique de l'app. Lancez ensuite la diffusion d'écran iOS et mettez le navigateur en plein écran."
+        },
+      ],
+      checklist: [
+        "Autoriser le réseau local pour l'app dans les Réglages iOS.",
+        "Tester l'entrée HDMI et le plein écran avant le cours ou la réunion.",
+        "Activer Ne pas déranger pour éviter les notifications en grand.",
+      ],
+      faqs: [
+        {
+          q: "Mon projecteur n'a ni navigateur ni Wi-Fi. Ça marche ?",
+          a: "Oui, si un ordinateur branché en HDMI peut ouvrir un navigateur. L'ordinateur reçoit l'écran de l'iPhone via le Wi-Fi local et le projecteur affiche simplement l'écran de l'ordinateur, sans fonction sans fil."
+        },
+        {
+          q: "Et s'il n'y a pas de Wi-Fi utilisable dans la salle ?",
+          a: "Activez le partage de connexion de l'iPhone et connectez-y l'ordinateur. Les deux appareils sont alors sur un réseau local que vous contrôlez, ce qui règle aussi l'isolation des appareils sur le Wi-Fi d'école ou de bureau."
+        },
+        {
+          q: "L'image sera-t-elle en retard sur ma voix ?",
+          a: "La recopie en Wi-Fi ajoute toujours un peu de délai : elle convient mieux aux diapositives, photos et démonstrations qu'aux jeux rapides. Un réseau 5 GHz stable et un récepteur proche du routeur aident à garder une image fluide."
+        },
+      ],
+    },
     'mirror-iphone-to-pc-browser': {
       badge: "Recopie d’écran • PC Windows",
       shortTitle: "iPhone vers le navigateur PC",
@@ -4034,6 +4390,49 @@ const LOCALIZED_OVERRIDES: Partial<Record<LocaleCode, Partial<Record<GuideSlug, 
     },
   },
   'pt-br': {
+    'mirror-iphone-to-projector': {
+      badge: "Espelhamento • Projetor",
+      shortTitle: "iPhone no projetor",
+      title: "Espelhe o iPhone num projetor sem Apple TV",
+      excerpt: "Espelhe seu iPhone no projetor da sala de aula ou de reunião sem Apple TV: abra no navegador o endereço local do Screen Mirroring: Browser Cast.",
+      steps: [
+        {
+          title: "Dê um navegador ao projetor",
+          body: "A maioria dos projetores não tem navegador: conecte um notebook por HDMI e use Chrome, Edge ou Safari como receptor. Um projetor inteligente com navegador pode abrir o endereço direto."
+        },
+        {
+          title: "Coloque o iPhone e o receptor no mesmo Wi-Fi",
+          body: "Conecte o iPhone e o notebook (ou o projetor inteligente) à mesma rede local. Se o Wi-Fi da escola ou do escritório isolar os aparelhos, conecte o notebook ao hotspot pessoal do iPhone."
+        },
+        {
+          title: "Inicie o espelhamento no app",
+          body: "Abra o Screen Mirroring: Browser Cast no iPhone ou iPad e escolha Espelhamento de Tela. O app mostra um endereço web local e um QR Code."
+        },
+        {
+          title: "Abra o endereço, transmita e use tela cheia",
+          body: "Digite o endereço no navegador do notebook. Se http://airplayx.local não resolver, use o IP numérico mostrado no app. Depois inicie a transmissão de tela do iOS e coloque o navegador em tela cheia."
+        },
+      ],
+      checklist: [
+        "Permita o acesso à rede local para o app nos Ajustes do iOS.",
+        "Teste a entrada HDMI e a tela cheia antes da aula ou reunião.",
+        "Ative o Não Perturbe para as notificações não aparecerem no telão.",
+      ],
+      faqs: [
+        {
+          q: "Meu projetor não tem navegador nem Wi-Fi. Dá para espelhar?",
+          a: "Sim, se um notebook conectado por HDMI puder abrir um navegador. O notebook recebe a tela do iPhone pelo Wi-Fi local e o projetor só mostra a tela do notebook, sem precisar de recursos sem fio."
+        },
+        {
+          q: "E se não houver Wi-Fi utilizável na sala?",
+          a: "Ative o hotspot pessoal do iPhone e conecte o notebook nele. Os dois ficam numa rede local que você controla, o que também resolve o isolamento de aparelhos no Wi-Fi da escola ou do escritório."
+        },
+        {
+          q: "A imagem vai atrasar em relação à minha voz?",
+          a: "Espelhar por Wi-Fi sempre adiciona um pouco de atraso, então combina mais com slides, fotos e demonstrações do que com jogos rápidos. Uma rede 5 GHz estável e o receptor perto do roteador ajudam na fluidez."
+        },
+      ],
+    },
     'mirror-iphone-to-pc-browser': {
       badge: "Espelhamento • PC Windows",
       shortTitle: "iPhone no navegador do PC",
