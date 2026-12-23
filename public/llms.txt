@@ -53,3 +53,4 @@ The site is available in 9 languages: English (https://airplayx.ldtiger.com/), J
 - Mirror iPhone to a Hotel TV Browser: No Apple TV Needed: https://airplayx.ldtiger.com/guides/mirror-iphone-to-hotel-tv-browser/
 - Browser Cast & 100% Local Wi-Fi: Zero Cloud: https://airplayx.ldtiger.com/guides/private-local-wifi-screen-mirroring/
 - Mirror iPhone to Chromebook: No AirPlay Receiver Needed: https://airplayx.ldtiger.com/guides/mirror-iphone-to-chromebook-browser/
+- Mirror iPhone to a Projector Without Apple TV: https://airplayx.ldtiger.com/guides/mirror-iphone-to-projector/
